@@ -12,6 +12,7 @@ take the kiwilaser card out and put the original back, and the box is as before.
 - **EmulationStation** as the start menu, with your games sorted by system. A game can also start by itself at switch-on.
 - **RetroArch** with up to 128 emulators, and **MAME 2010** tuned for this box.
 - Standalone emulators for NES, SNES, Mega Drive, Neo Geo and C64, plus OpenBOR.
+- **Ports**: OpenTyrian, Prince of Persia, OpenJazz, OpenClaw, DOSBox, Amiberry and more. Most need your own game files.
 - **Recomps**: arcade games turned into programs of their own, built on your PC from your own ROMs. CPS-1, CPS-2, Killer Instinct 1 and 2.
 - Versions for a **normal monitor** (VGA, HDMI) or a **CRT TV / 15 kHz arcade monitor**. The CRT versions are untested on a real CRT.
 
@@ -22,7 +23,8 @@ take the kiwilaser card out and put the original back, and the box is as before.
 3. Answer a few questions. It copies your games and makes the new card.
 4. Take the original card out of the box, put the kiwilaser card in, switch on.
 
-New recomps and updates come through the [catalogue](https://github.com/Kiwi-Laser/catalog): choose "Add or update recomps" in the installer.
+New versions, ports and recomps come through the [catalogue](https://github.com/Kiwi-Laser/catalog). Put the card into your PC, start the installer and choose
+"Update a kiwilaser card, add ports" (from pre-alpha 2) or "Add or update recomps".
 
 ## Which boxes
 
