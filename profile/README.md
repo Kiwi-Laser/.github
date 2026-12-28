@@ -1,5 +1,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Kiwi-Laser/.github/main/profile/banner.png" alt="Kiwi Laser" width="820"></p>
 
+<p align="center"><b>Kiwi Laser is made by a Kiwi who is laser focused on improving Linux Pandora's boxes.</b></p>
+
 # Kiwilaser
 
 Custom firmware for Linux-based **Pandora arcade boxes** (Rockchip RK3128). It starts from its own SD card or USB stick. Your original card stays as it is:
@@ -48,7 +50,7 @@ lines to send in an [issue](https://github.com/Kiwi-Laser/installer/issues), so 
 
 **Not supported**
 
-- Android boxes: 3D Saga, Saga EX2, Pandora Games 3D, 3D WiFi, Treasure 3D, Key 7, Heroes 5, Box 9H, 28S
+- Android boxes, and there are no plans to add them: 3D Saga, Saga EX2, Pandora Games 3D, 3D WiFi, Treasure 3D, Key 7, Heroes 5, Box 9H, 28S
 - Linux boxes with another system: Pandora 5S, 6S, 9, 9D, 11s Pro, 12, X Plus, 60S 3D, Saga 3333, Saga DX 3500, OS Austar L-01
 
 ## No games, no ROMs
