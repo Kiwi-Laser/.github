@@ -26,7 +26,7 @@ take the kiwilaser card out and put the original back, and the box is as before.
 4. Take the original card out of the box, put the kiwilaser card in, switch on.
 
 New versions, ports and recomps come through the [catalogue](https://github.com/Kiwi-Laser/catalog). Put the card into your PC, start the installer and choose
-"Update a kiwilaser card, add ports" (from pre-alpha 2) or "Add or update recomps".
+"Update a card, add ports" (from pre-alpha 2; cards that still run Pandory can be updated too) or "Add or update recomps".
 
 ## Which boxes
 
