@@ -9,6 +9,8 @@ take the kiwilaser card out and put the original back, and the box is as before.
 
 > **Pre-alpha.** For testers. Expect rough edges, and keep your original card safe.
 
+💬 **Questions, feedback, test reports?** Join the community on **[Discord](https://discord.gg/cmaTfVmf9S)**.
+
 ## What you get
 
 - **EmulationStation** as the start menu, with your games sorted by system. A game can also start by itself at switch-on.
