@@ -14,19 +14,22 @@ take the kiwilaser card out and put the original back, and the box is as before.
 - **EmulationStation** as the start menu, with your games sorted by system. A game can also start by itself at switch-on.
 - **RetroArch** with up to 128 emulators, and **MAME 2010** tuned for this box.
 - Standalone emulators for NES, SNES, Mega Drive, Neo Geo and C64, plus OpenBOR.
-- **Ports**: OpenTyrian, Prince of Persia, OpenJazz, OpenClaw, DOSBox, Amiberry and more. Most need your own game files.
-- **Recomps**: arcade games turned into programs of their own, built on your PC from your own ROMs. CPS-1, CPS-2, Killer Instinct 1 and 2.
+- **The [Store](https://github.com/Kiwi-Laser/catalog)**, for a finished card, with the versions we consider stable:
+  - ports such as OpenTyrian, Prince of Persia, OpenJazz, OpenClaw, DOSBox and Amiberry. Most need your own game files.
+  - recomps: arcade games turned into programs of their own, built on your PC from your own ROMs. CPS-1, CPS-2, Killer Instinct 1 and 2.
+  - newer versions of everything on the card.
 - Versions for a **normal monitor** (VGA, HDMI) or a **CRT TV / 15 kHz arcade monitor**. The CRT versions are untested on a real CRT.
 
 ## How it works
 
 1. Put your box's original SD card and an empty card or USB stick into a PC.
-2. Run the **[Kiwilaser Installer](https://github.com/Kiwi-Laser/installer)** (Windows 10/11).
+2. Run the **[Kiwilaser Installer](https://github.com/Kiwi-Laser/installer)** (Windows 10/11; for Linux in the terminal, from pre-alpha 2).
 3. Answer a few questions. It copies your games and makes the new card.
 4. Take the original card out of the box, put the kiwilaser card in, switch on.
 
-New versions, ports and recomps come through the [catalogue](https://github.com/Kiwi-Laser/catalog). Put the card into your PC, start the installer and choose
-"Update a card, add ports" (from pre-alpha 2; cards that still run Pandory can be updated too) or "Add or update recomps".
+Ports, recomps and new versions come later, whenever you like: put the card into your PC, start the installer and choose **Store** (from pre-alpha 2; it also works for cards that still
+run Pandory). Building recomps on Windows needs WSL, Microsoft's Linux part of Windows. The installer sets it up; here is
+[what Windows will ask you, and why](https://github.com/Kiwi-Laser/installer#what-windows-will-ask-you-and-why).
 
 ## Which boxes
 
