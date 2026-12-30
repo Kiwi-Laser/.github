@@ -59,18 +59,20 @@ Measured on a Pandora Saga DX 5000 at 640x480. Its screen refreshes 59.5 times a
 
 ### Dreamcast speed (Reicast emulator)
 
-Dreamcast games run in Reicast, from the [Store](https://github.com/Kiwi-Laser/catalog). It needs your own games and your own BIOS files. Measured on the same Pandora Saga DX 5000 at 640x480, on 29 and 30 December 2026:
+Dreamcast games run in Reicast, from the [Store](https://github.com/Kiwi-Laser/catalog). It needs your own games and your own BIOS files. Measured on the same Pandora Saga DX 5000 at 640x480, on 30 December 2026:
 
 | Game | Speed (100 % = as on the console) | Pictures shown per second |
 |---|---|---|
-| Marvel vs. Capcom 2 | **99 to 100 %** | 58 to 60 in a fight |
-| Soulcalibur | **99 to 100 %** | about 48 of 60 in a fight |
-| Crazy Taxi 2 | **99 to 100 %** | 52 to 54 of 60 while driving |
+| Marvel vs. Capcom 2 | **99 to 100 %** | 59 to 60 in a fight |
+| Soulcalibur | **99 to 100 %** | 48 to 55 of 60 in a fight, mostly 48 |
+| Jet Set Radio | **99 to 100 %** | 29 to 30 in play, all that the game makes |
+| Crazy Taxi 2 | **99 to 100 %** | 41 to 60 while driving, mostly about 51 |
 | Sonic Adventure 2 | **98 to 100 %** | 36 to 40 of 60 in the first level |
-| Jet Set Radio | **99 to 100 %** | 30, all that the game makes |
+| Shenmue (disc 1) | **97 to 100 %** in the house, 83 to 92 % in the heaviest scenes of the opening | 24 to 30 in the house |
+| Space Channel 5 | **84 to 92 %** in most of the first level | 25 to 30 |
 | Unreal Tournament | 100 % in small rooms, **52 to 76 %** in open places | 30 to 60 |
 
-At 100 % the game and its sound run at the right speed. Where fewer pictures are shown, the emulator leaves some out to keep up, never two in a row. These are short runs of one to two minutes. Marvel vs. Capcom 2 and Crazy Taxi 2 were measured with a build one day older than the released one. Other games are not measured yet, and some will be slower.
+At 100 % the game and its sound run at the right speed. Where fewer pictures are shown, the emulator leaves some out to keep up, never two in a row. **Space Channel 5 is not at full speed:** its music slows down too, which makes it harder to hit the beat. The streets in Shenmue are not measured yet. These are short runs with less than a minute of play each. Other games are not measured yet, and some will be slower.
 
 ## How to install custom firmware on a Pandora's Box
 
