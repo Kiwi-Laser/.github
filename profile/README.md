@@ -64,15 +64,17 @@ Dreamcast games run in Reicast, from the [Store](https://github.com/Kiwi-Laser/c
 | Game | Speed (100 % = as on the console) | Pictures shown per second |
 |---|---|---|
 | Marvel vs. Capcom 2 | **99 to 100 %** | 59 to 60 in a fight |
+| Space Channel 5 | **99 to 100 %** in the first level, short dips to 94 % | 28 to 30, the game makes 30 |
 | Soulcalibur | **99 to 100 %** | 48 to 55 of 60 in a fight, mostly 48 |
 | Jet Set Radio | **99 to 100 %** | 29 to 30 in play, all that the game makes |
 | Crazy Taxi 2 | **99 to 100 %** | 41 to 60 while driving, mostly about 51 |
 | Sonic Adventure 2 | **98 to 100 %** | 36 to 40 of 60 in the first level |
 | Shenmue (disc 1) | **97 to 100 %** in the house, 83 to 92 % in the heaviest scenes of the opening | 24 to 30 in the house |
-| Space Channel 5 | **84 to 92 %** in most of the first level | 25 to 30 |
-| Unreal Tournament | 100 % in small rooms, **52 to 76 %** in open places | 30 to 60 |
+| Unreal Tournament | **95 to 100 %** in most of a match, 80 to 90 % in the heaviest places | 34 to 60 |
 
-At 100 % the game and its sound run at the right speed. Where fewer pictures are shown, the emulator leaves some out to keep up, never two in a row. **Space Channel 5 is not at full speed:** its music slows down too, which makes it harder to hit the beat. The streets in Shenmue are not measured yet. These are short runs with less than a minute of play each. Other games are not measured yet, and some will be slower.
+Marvel vs. Capcom 2, Space Channel 5 and Unreal Tournament were measured with version [pandorydx-20261230-2](https://github.com/Poligraf/reicast-emulator/releases/tag/pandorydx-20261230-2), the other games with the version before it. That newer version made Space Channel 5 faster (84 to 92 % before) and Unreal Tournament too (52 to 76 % in open places before).
+
+At 100 % the game and its sound run at the right speed. Two things keep it there by themselves when a game is heavy: the emulator leaves out some pictures, never two in a row, and it lets the console's processor do less, never below 70 % (KEEP FULL SPEED in its menu). The streets in Shenmue are not measured yet. These are short runs with less than a minute of play each. Other games are not measured yet, and some will be slower.
 
 ## How to install custom firmware on a Pandora's Box
 
