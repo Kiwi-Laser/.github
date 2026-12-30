@@ -1,45 +1,128 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Kiwi-Laser/.github/main/profile/banner.png" alt="Kiwi Laser" width="820"></p>
+# Kiwilaser – Custom Firmware for Pandora Box Arcade Systems
+
+<p align="center"><img src="https://raw.githubusercontent.com/Kiwi-Laser/.github/main/profile/banner.png" alt="Kiwi Laser: custom firmware for Linux Pandora's Box arcade consoles" width="820"></p>
 
 <p align="center"><b>Kiwi Laser is made by a Kiwi who is laser focused on improving Linux Pandora's boxes.</b></p>
 
-# Kiwilaser
+**Kiwilaser is an open-source custom firmware (CFW) for Linux-based Pandora Box arcade machines using the Rockchip RK3128 processor.**
 
-Custom firmware for Linux-based **Pandora arcade boxes** (Rockchip RK3128). It starts from its own SD card or USB stick. Your original card stays as it is:
-take the kiwilaser card out and put the original back, and the box is as before.
+It starts from its own SD card or USB stick, in place of your original card, and brings EmulationStation, RetroArch, arcade emulation and more.
+Looking for a Pandora Box **jailbreak**? This does that job, and nothing on your original card is changed: put it back in, and the box is as before.
 
-> **Pre-alpha.** For testers. Expect rough edges, and keep your original card safe.
+Compatible with selected Pandora Saga DX, Pandora Box DX and Pandora Box CX systems. [See the full list](#supported-pandoras-box-models).
+
+**[Download](https://github.com/Kiwi-Laser/installer/releases)** · **[Is my box supported?](#supported-pandoras-box-models)** · **[Ports and emulators](https://github.com/Kiwi-Laser/catalog)** · **[Speed](#measured-speed-on-a-real-box)** · **[Add games](#how-to-add-games-to-a-pandora-box)** · **[Controls](#controls-no-select-button-or-keyboard-needed)** · **[Help test](#testers-wanted)** · **[FAQ](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+
+> **Looking for Pandora Box CFW testers!** Kiwilaser is now in **alpha** and needs owners of compatible Pandora arcade machines to help test hardware compatibility and
+> [report bugs](https://github.com/Kiwi-Laser/installer/issues). Expect rough edges, and keep your original card safe.
 
 💬 **Questions, feedback, test reports?** Join the community on **[Discord](https://discord.gg/cmaTfVmf9S)**.
 
-## What you get
+## What the custom firmware adds
 
-- **EmulationStation** as the start menu, with your games sorted by system. A game can also start by itself at switch-on.
-- **RetroArch** with up to 128 emulators, and **MAME 2010** tuned for this box.
+- **EmulationStation** as the start menu, with your games sorted by system. Search, favorites, last played, video previews, and a game can start by itself at switch-on.
+- **RetroArch 1.22.2** with up to 128 emulators, save states and rewind, and **MAME 2010** tuned for this box.
 - Standalone emulators for NES, SNES, Mega Drive, Neo Geo and C64, plus OpenBOR.
 - **The [Store](https://github.com/Kiwi-Laser/catalog)**, for a finished card, with the versions we consider stable:
   - ports such as OpenTyrian, Prince of Persia, OpenJazz, OpenClaw, DOSBox and Amiberry. Most need your own game files.
-  - recomps: arcade games turned into programs of their own, built on your PC from your own ROMs. CPS-1, CPS-2, Killer Instinct 1 and 2.
+  - recomps: arcade games turned into programs of their own, built on your PC from your own ROMs. **Killer Instinct at 60 fps without frameskip**, Killer Instinct 2, and up to 96 CPS-1 and CPS-2 games.
   - newer versions of everything on the card.
 - Versions for a **normal monitor** (VGA, HDMI) or a **CRT TV / 15 kHz arcade monitor**. The CRT versions are untested on a real CRT.
+- **More than 80 systems**, from arcade, NES, SNES, Mega Drive and PlayStation to Amiga, C64, DOS and MSX. Choose the emulator for each game.
+- **TATE mode** for turned screens, and sound through a USB audio adapter.
 
-## How it works
+## Measured speed on a real box
+
+Measured on a Pandora Saga DX 5000 at 640x480. Its screen refreshes 59.5 times a second, so 59 to 60 fps is full speed. The other supported boxes have the same RK3128 chip, but nobody has measured them yet.
+
+| Game | How it runs | Measured |
+|---|---|---|
+| Killer Instinct 1 and 2 | recomp | **59.5 fps on all 24 stages**, frameskip off. The first 15 seconds after the start are slower |
+| 16 Capcom games, among them Alien vs. Predator, Cadillacs and Dinosaurs, Final Fight, Street Fighter II, The Punisher and X-Men: Children of the Atom | recomp | **59.6 fps**, every picture drawn |
+| Super Smash Bros. (Nintendo 64) | port | **59.4 to 59.7 fps** on all nine stages, with four fighters |
+| Mario Kart 64 | port | **29.8 fps** with one and with two players, no picture left out. That is full speed: one picture for every second refresh |
+| Marvel vs. Capcom 2 | port | **59.3 fps** on average (arcade version), **59.5 fps** (Dreamcast version) |
+| Street Fighter III: New Generation | port | **full speed**, with a short hitch at some scene changes |
+| Metal Slug 1, 2 and 5, The King of Fighters '98, Windjammers | Geolith, the accurate Neo Geo emulator | **59.2 fps**, no picture left out |
+| Turrican, The Chaos Engine, Lemmings | Amiberry (Amiga) | **full speed** in play |
+
+**MAME 2010** draws its picture on a second processor core. Its raw speed, where 100 % is full speed: Street Fighter II 381 %, The Simpsons 325 %, Metal Slug 184 %, Mortal Kombat II 168 %, NBA Jam 149 %.
+
+**Not at full speed:** Golden Axe: The Revenge of Death Adder in MAME 2010 (about 90 %) and the native NBA Jam port. MAME 2010 knows about 8,800 sets and only a small part was tried; 3D games may be slow, and a game that does not run in MAME 0.139 does not run here.
+
+## How to install custom firmware on a Pandora's Box
 
 1. Put your box's original SD card and an empty card or USB stick into a PC.
-2. Run the **[Kiwilaser Installer](https://github.com/Kiwi-Laser/installer)** (Windows 10/11; for Linux in the terminal, from pre-alpha 2).
+2. [Download the **Kiwilaser Installer**](https://github.com/Kiwi-Laser/installer/releases) for Windows 10/11 or Linux and run it.
 3. Answer a few questions. It copies your games and makes the new card.
 4. Take the original card out of the box, put the kiwilaser card in, switch on.
 
-Ports, recomps and new versions come later, whenever you like: put the card into your PC, start the installer and choose **Store** (from pre-alpha 2; it also works for cards that still
+Ports, recomps and new versions come later, whenever you like: put the card into your PC, start the installer and choose **Store** (it also works for cards that still
 run Pandory). Building recomps on Windows needs WSL, Microsoft's Linux part of Windows. The installer sets it up; here is
 [what Windows will ask you, and why](https://github.com/Kiwi-Laser/installer#what-windows-will-ask-you-and-why).
 
-## Which boxes
+## How to add games to a Pandora Box
+
+The installer copies the games from your original card. To add your own, put the kiwilaser card into your PC, copy the files into the right folder and start the box again. Make the folder if it is not there.
+
+| Games | Folder on the card |
+|---|---|
+| Arcade (MAME, FinalBurn) | `roms` or `roms_kiwilaser/arcade` |
+| Arcade, MAME 2010 (0.139) sets | `mame2010` |
+| NES / Famicom | `roms_fc` |
+| Super Nintendo (SNES) | `roms_sfc` |
+| Mega Drive / Genesis | `roms_md` |
+| PlayStation (PS1) | `roms_kiwilaser/psx` |
+| Game Boy, Game Boy Color, Game Boy Advance | `roms_kiwilaser/gb`, `gbc`, `gba` |
+| Master System, Game Gear | `roms_kiwilaser/mastersystem`, `gamegear` |
+| PC Engine / TurboGrafx-16 | `roms_kiwilaser/pce` |
+| Neo Geo | `roms_kiwilaser/neogeo` |
+| Commodore 64, Amiga | `roms_kiwilaser/c64`, `amiga` |
+
+Some systems also need a BIOS file, for example PlayStation, Amiga and Neo Geo. BIOS files go into `roms_kiwilaser/bios`; keep `neogeo.zip` next to your Neo Geo games as well.
+
+The full list, with file types and emulators, is in `kiwilaser/es/README.txt` on the card and under **Start > HELP** on the box.
+
+## Controls: no Select button or keyboard needed
+
+In a RetroArch game, **hold Start**, then press:
+
+| Button | What it does |
+|---|---|
+| Start of player 2 | open or close the RetroArch menu |
+| 1 | quick save |
+| 2 | quick load |
+| 3 | rewind, as long as you hold it |
+| 4 | quit the game |
+| 5 / 6 | previous / next save slot |
+
+In arcade games Start also puts in the coin. In MAME 2010 both Start buttons together open MAME's own menu.
+
+**In the start menu:** choose a game, press button 1 and hold Start until **GAME OPTIONS** opens. There you choose the emulator for this game or for the whole system, turn the picture (TATE), add a favorite, or let the game start at switch-on.
+
+## Testers wanted
+
+Kiwilaser is in **alpha**. One box is confirmed so far, the Pandora Saga DX 5000. Every other model in the table below needs its first tester, and that can be you.
+
+**Most wanted:** any Pandora Box DX, CX or EX, the other Saga DX models, JAMMA boards, a CRT TV or 15 kHz arcade monitor, and anyone who can build recomps on Windows.
+
+1. Make a card with the [installer](https://github.com/Kiwi-Laser/installer/releases). Your original card is only read.
+2. Start the box with it. Try the menu, the buttons, the sound and a few games.
+3. In the menu press **Start**, choose **SAVE LOG FOR SUPPORT** and wait 10 seconds. Switch off and put the card into your PC.
+4. Post your box's name, what worked, what did not, and the file `kiwilaser/es/kiwilaser-report.txt` in an [issue](https://github.com/Kiwi-Laser/installer/issues) or on [Discord](https://discord.gg/cmaTfVmf9S).
+
+The report holds the names of the last games you played and no passwords. Issues are public. "It just works" is a useful report too: it moves your box from "should work" to "works".
+
+## Supported Pandora's Box models
+
+Shops sell these boxes under many names, often with a game count such as "2800 in 1", "3000 in 1" or "5000 in 1". The name and the count do not tell you for sure what is inside.
+**To check yours:** put its SD card into a PC and look in the `roms` folder. `had.zip` together with `hadc.zip` or `hads.zip` means it is the right kind of box.
 
 All of these are Linux boxes with the RK3128 chip whose SD card has `had.zip` and `hadc.zip` (or `hads.zip`) in its `roms` folder.
 
 | Box | Board / firmware date | State |
 |---|---|---|
-| Pandora Saga DX 5000 |  | **Works** (tested on a real box, with an earlier version) |
+| Pandora Saga DX 5000 |  | **Works** (tested on a real box) |
 | Pandora Saga DX Plus (v1) |  | **Should work**, not tested on a real box yet |
 | Pandora Saga DX Plus (v2) |  | **Should work**, not tested on a real box yet |
 | Pandora Saga DX 2 Plus | RK3128 V1.1 | **Should work**, not tested on a real box yet |
@@ -68,9 +151,83 @@ lines to send in an [issue](https://github.com/Kiwi-Laser/installer/issues), so 
 
 **Not supported**
 
-- Android boxes, and there are no plans to add them: 3D Saga, Saga EX2, Pandora Games 3D, 3D WiFi, Treasure 3D, Key 7, Heroes 5, Box 9H, 28S
-- Linux boxes with another system: Pandora 5S, 6S, 9, 9D, 11s Pro, 12, X Plus, 60S 3D, Saga 3333, Saga DX 3500, OS Austar L-01
+- Android Pandora boxes, and there are no plans to add them: 3D Saga, Saga EX2, Pandora Games 3D, 3D WiFi, Treasure 3D, Key 7, Heroes 5, Box 9H, 28S
+- Linux Pandora boxes with another system: Pandora 5S, 6S, 9, 9D, 11s Pro, 12, X Plus, 60S 3D, Saga 3333, Saga DX 3500, OS Austar L-01
+
+## What is inside a Pandora Box DX or Saga DX
+
+Read from a Pandora Saga DX 5000. All supported boxes use the same chip.
+
+| | |
+|---|---|
+| Chip | Rockchip RK3128: four ARM Cortex-A7 cores (32-bit, with NEON) |
+| Graphics | ARM Mali-400, OpenGL ES 2.0. It normally runs at 200 MHz; our newer 3D ports raise it to 480 MHz while you play |
+| Memory | 256 MB, about 165 MB of it free when a game starts |
+| System | Linux 4.4, glibc 2.26, SDL 2.0.7 |
+| Picture | 640x480 is what we test on the box. 1280x720 was mostly checked on a PC only |
+
+## FAQ
+
+### Is this a Pandora's Box jailbreak?
+
+It does what most people mean by that: it lets the box run other software, such as RetroArch, EmulationStation and ports. The usual name is custom firmware, or CFW. Nothing on your original card is changed, because Kiwilaser starts from its own SD card or USB stick.
+
+### Can I put RetroArch or EmulationStation on a Pandora Box DX?
+
+Yes, if your box is one of the [supported models](#supported-pandoras-box-models). A kiwilaser card has both: EmulationStation is the start menu, and RetroArch comes with up to 128 emulators.
+
+### Will it change or brick my Pandora's Box?
+
+The installer only reads your original SD card, and Kiwilaser runs from a separate card or USB stick. To go back, put the original card in again. It is still alpha, so keep that card safe.
+
+### Can a Pandora Box run Killer Instinct at full speed?
+
+Yes. With the Killer Instinct recomp from the Store it runs at 60 fps without frameskip: we measured 59.5 fps, the refresh rate of the screen, on all 24 stages of the two games. You need your own `kinst.zip` and `kinst.chd`, and the installer builds the game on your PC.
+
+### Is my Pandora Box Linux or Android?
+
+Look at its SD card on a PC. If the `roms` folder has `had.zip` with `hadc.zip` or `hads.zip`, it is a Linux box of the kind Kiwilaser is made for. Android boxes, such as the 3D Saga, Saga EX2 and Box 9H, are not supported.
+
+### My Pandora Box SD card is broken. Can Kiwilaser replace it?
+
+Not without the original files. The installer needs the firmware files from your own card and does not include them. A copy of the card's files in a folder on your PC works too, so make that copy while the card still works.
+
+### Can I use a USB stick, and does it have to be FAT32?
+
+Yes to both. The installer can format the card or stick for you, also above 32 GB. That erases it. When you start from USB, take the original SD card out first: the box reads the SD slot before USB.
+
+### Does it work on a CRT or in a JAMMA arcade cabinet?
+
+There are versions for CRT TVs and 15 kHz arcade monitors, but nobody has tested them on a real CRT yet. Use such a card only on a CRT, never on a computer monitor, and switch off at once if the picture rolls or stays black. Several JAMMA boards are in the table above as "should work". Testers are very welcome.
+
+### I already use Pandory. Can I use this?
+
+Yes, on a supported box. The installer asks if your card was patched by Pandory and then takes the untouched files from its backup. The Store can also update cards that still run Pandory.
+
+### The screen stays black at the first start. Is it broken?
+
+Give it about a minute. At the first start of a card with many games the menu reads all of them. Later starts take seconds.
+
+### MAME shows a text and does not go on. What now?
+
+That is MAME's legal notice, shown the first time each game is started. Move the stick left, then right.
+
+### Can a game start by itself when I switch the box on?
+
+Yes. Set **START AT BOOT** to on in the GAME OPTIONS of that game. When you quit it, the menu opens. To skip the game once, hold Start while you switch on.
+
+### Does it have RetroAchievements?
+
+They are built into RetroArch and switched off. You turn them on in RetroArch under Settings > Achievements. The box needs a network connection for them.
+
+### Are games or ROMs included?
+
+No commercial games are. You use the games from your own card and your own files.
 
 ## No games, no ROMs
 
-Nothing here contains commercial games or the box maker's firmware. You use the files from your own card.
+Nothing here contains commercial games or the box maker's firmware. You use the files from your own card. Kiwilaser is a community project, not made or supported by the makers or sellers of these boxes.
+
+## License
+
+Kiwilaser's own code is licensed under the [GNU General Public License v3.0](https://github.com/Kiwi-Laser/installer/blob/main/LICENSE) (GPL-3.0). The emulators, ports and other third-party software keep their own licenses.
