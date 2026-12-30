@@ -177,7 +177,7 @@ Read from a Pandora Saga DX 5000. All supported boxes use the same chip.
 
 It does what most people mean by that: it lets the box run other software, such as RetroArch, EmulationStation and ports. The usual name is custom firmware, or CFW. Nothing on your original card is changed, because Kiwilaser starts from its own SD card or USB stick.
 
-### Can I put RetroArch or EmulationStation on a Pandora Box DX?
+### Can RetroArch or EmulationStation run on a Pandora Box DX?
 
 Yes, if your box is one of the [supported models](#supported-pandoras-box-models). A kiwilaser card has both: EmulationStation is the start menu, and RetroArch comes with up to 128 emulators.
 
@@ -197,7 +197,7 @@ Look at its SD card on a PC. If the `roms` folder has `had.zip` with `hadc.zip` 
 
 Not without the original files. The installer needs the firmware files from your own card and does not include them. A copy of the card's files in a folder on your PC works too, so make that copy while the card still works.
 
-### Can I use a USB stick, and does it have to be FAT32?
+### Does the card or stick have to be FAT32, and can it be USB?
 
 Yes to both. The installer can format the card or stick for you, also above 32 GB. That erases it. When you start from USB, take the original SD card out first: the box reads the SD slot before USB.
 
@@ -205,7 +205,7 @@ Yes to both. The installer can format the card or stick for you, also above 32 G
 
 There are versions for CRT TVs and 15 kHz arcade monitors, but nobody has tested them on a real CRT yet. Use such a card only on a CRT, never on a computer monitor, and switch off at once if the picture rolls or stays black. Several JAMMA boards are in the table above as "should work". Testers are very welcome.
 
-### I already use Pandory. Can I use this?
+### Does this work on a card that already runs Pandory?
 
 Yes, on a supported box. If Pandory already patched your card, the installer does not use the patched files. It takes your box's original files from the backup on that card. The Store can also update cards that still run Pandory.
 
@@ -217,7 +217,7 @@ Give it about a minute. At the first start of a card with many games the menu re
 
 That is MAME's legal notice, shown the first time each game is started. Move the stick left, then right.
 
-### Can a game start by itself when I switch the box on?
+### Can a game start by itself at switch-on?
 
 Yes. Set **START AT BOOT** to on in the GAME OPTIONS of that game. When you quit it, the menu opens. To skip the game once, hold Start while you switch on.
 
