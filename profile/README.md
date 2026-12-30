@@ -57,8 +57,7 @@ Measured on a Pandora Saga DX 5000 at 640x480. Its screen refreshes 59.5 times a
 3. Answer a few questions. It copies your games and makes the new card.
 4. Take the original card out of the box, put the kiwilaser card in, switch on.
 
-Ports, recomps and new versions come later, whenever you like: put the card into your PC, start the installer and choose **Store** (it also works for cards that still
-run Pandory). Building recomps on Windows needs WSL, Microsoft's Linux part of Windows. The installer sets it up; here is
+Ports, recomps and new versions come later, whenever you like: put the card into your PC, start the installer and choose **Store**. Building recomps on Windows needs WSL, Microsoft's Linux part of Windows. The installer sets it up; here is
 [what Windows will ask you, and why](https://github.com/Kiwi-Laser/installer#what-windows-will-ask-you-and-why).
 
 ## How to add games to a Pandora Box
