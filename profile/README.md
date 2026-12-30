@@ -30,6 +30,7 @@ Compatible with selected Pandora Saga DX, Pandora Box DX and Pandora Box CX syst
 - Standalone emulators for NES, SNES, Mega Drive, Neo Geo and C64, plus OpenBOR.
 - **The [Store](https://github.com/Kiwi-Laser/catalog)**, for a finished card, with the versions we consider stable:
   - ports such as OpenTyrian, Prince of Persia, OpenJazz, OpenClaw, DOSBox and Amiberry. Most need your own game files.
+  - a **Dreamcast** emulator, Reicast, for your own games. [Measured speed](#dreamcast-speed-reicast-emulator).
   - recomps: arcade games turned into programs of their own, built on your PC from your own ROMs. **Killer Instinct at 60 fps without frameskip**, Killer Instinct 2, and up to 96 CPS-1 and CPS-2 games.
   - newer versions of everything on the card.
 - Versions for a **normal monitor** (VGA, HDMI) or a **CRT TV / 15 kHz arcade monitor**. The CRT versions are untested on a real CRT.
@@ -55,6 +56,21 @@ Measured on a Pandora Saga DX 5000 at 640x480. Its screen refreshes 59.5 times a
 **MAME 2010** draws its picture on a second processor core. Its raw speed, where 100 % is full speed: Street Fighter II 381 %, The Simpsons 325 %, Metal Slug 184 %, Mortal Kombat II 168 %, NBA Jam 149 %.
 
 **Not at full speed:** Golden Axe: The Revenge of Death Adder in MAME 2010 (about 90 %). MAME 2010 knows about 8,800 sets and only a small part was tried; 3D games may be slow, and a game that does not run in MAME 0.139 does not run here.
+
+### Dreamcast speed (Reicast emulator)
+
+Dreamcast games run in Reicast, from the [Store](https://github.com/Kiwi-Laser/catalog). It needs your own games and your own BIOS files. Measured on the same Pandora Saga DX 5000 at 640x480, on 29 and 30 December 2026:
+
+| Game | Speed (100 % = as on the console) | Pictures shown per second |
+|---|---|---|
+| Marvel vs. Capcom 2 | **99 to 100 %** | 58 to 60 in a fight |
+| Soulcalibur | **99 to 100 %** | about 48 of 60 in a fight |
+| Crazy Taxi 2 | **99 to 100 %** | 52 to 54 of 60 while driving |
+| Sonic Adventure 2 | **98 to 100 %** | 36 to 40 of 60 in the first level |
+| Jet Set Radio | **99 to 100 %** | 30, all that the game makes |
+| Unreal Tournament | 100 % in small rooms, **52 to 76 %** in open places | 30 to 60 |
+
+At 100 % the game and its sound run at the right speed. Where fewer pictures are shown, the emulator leaves some out to keep up, never two in a row. These are short runs of one to two minutes. Marvel vs. Capcom 2 and Crazy Taxi 2 were measured with a build one day older than the released one. Other games are not measured yet, and some will be slower.
 
 ## How to install custom firmware on a Pandora's Box
 
