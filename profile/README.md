@@ -38,7 +38,7 @@ Compatible with selected Pandora Saga DX, Pandora Box DX and Pandora Box CX syst
 
 ## Measured speed on a real box
 
-Measured on a Pandora Saga DX 5000 at 640x480. Its screen refreshes 59.5 times a second, so 59 to 60 fps is full speed. The other supported boxes have the same RK3128 chip, but nobody has measured them yet.
+Measured on a Pandora Saga DX 5000 at 640x480. Its screen refreshes 59.5 times a second, so 59 to 60 fps is full speed for most games. The other supported boxes have the same RK3128 chip, but nobody has measured them yet.
 
 | Game | How it runs | Measured |
 |---|---|---|
@@ -48,12 +48,13 @@ Measured on a Pandora Saga DX 5000 at 640x480. Its screen refreshes 59.5 times a
 | Mario Kart 64 | port | **29.8 fps** with one and with two players, no picture left out. That is full speed: one picture for every second refresh |
 | Marvel vs. Capcom 2 | port | **59.3 fps** on average (arcade version), **59.5 fps** (Dreamcast version) |
 | Street Fighter III: New Generation | port | **full speed**, with a short hitch at some scene changes |
+| NBA Jam | port and recomp | **54.7 fps**, 0 of 6,600 pictures left out, with one player. That is full speed: the arcade board itself runs at 54.7 |
 | Metal Slug 1, 2 and 5, The King of Fighters '98, Windjammers | Geolith, the accurate Neo Geo emulator | **59.2 fps**, no picture left out |
 | Turrican, The Chaos Engine, Lemmings | Amiberry (Amiga) | **full speed** in play |
 
 **MAME 2010** draws its picture on a second processor core. Its raw speed, where 100 % is full speed: Street Fighter II 381 %, The Simpsons 325 %, Metal Slug 184 %, Mortal Kombat II 168 %, NBA Jam 149 %.
 
-**Not at full speed:** Golden Axe: The Revenge of Death Adder in MAME 2010 (about 90 %) and the native NBA Jam port. MAME 2010 knows about 8,800 sets and only a small part was tried; 3D games may be slow, and a game that does not run in MAME 0.139 does not run here.
+**Not at full speed:** Golden Axe: The Revenge of Death Adder in MAME 2010 (about 90 %). MAME 2010 knows about 8,800 sets and only a small part was tried; 3D games may be slow, and a game that does not run in MAME 0.139 does not run here.
 
 ## How to install custom firmware on a Pandora's Box
 
