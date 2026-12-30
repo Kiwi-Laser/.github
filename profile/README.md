@@ -3,6 +3,8 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Kiwi-Laser/.github/main/profile/banner.png" alt="Kiwi Laser: custom firmware for Linux Pandora's Box arcade consoles" width="820"></p>
 
 <p align="center"><b>Kiwi Laser is made by a Kiwi who is laser focused on improving Linux Pandora's boxes.</b></p>
+<p align="center"><a href="https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md"><b>&#9654; Start here: step-by-step walkthrough with pictures (Windows)</b></a></p>
+
 
 **Kiwilaser is an open-source custom firmware (CFW) for Linux-based Pandora Box arcade machines using the Rockchip RK3128 processor.**
 
@@ -11,11 +13,10 @@ Looking for a Pandora Box **jailbreak**? This does that job, and nothing on your
 
 Compatible with selected Pandora Saga DX, Pandora Box DX and Pandora Box CX systems. [See the full list](#supported-pandoras-box-models).
 
-**[Download](https://github.com/Kiwi-Laser/installer/releases)** · **[Is my box supported?](#supported-pandoras-box-models)** · **[Ports and emulators](https://github.com/Kiwi-Laser/catalog)** · **[Speed](#measured-speed-on-a-real-box)** · **[Add games](#how-to-add-games-to-a-pandora-box)** · **[Controls](#controls-no-select-button-or-keyboard-needed)** · **[Help test](#testers-wanted)** · **[FAQ](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
-
-> **New here? [Step-by-step walkthrough with pictures](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md)** of making a card and using the Store, for Windows and Linux.
+**[Walkthrough](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md)** · **[Download](https://github.com/Kiwi-Laser/installer/releases)** · **[Is my box supported?](#supported-pandoras-box-models)** · **[Ports and emulators](https://github.com/Kiwi-Laser/catalog)** · **[Speed](#measured-speed-on-a-real-box)** · **[Add games](#how-to-add-games-to-a-pandora-box)** · **[Controls](#controls-no-select-button-or-keyboard-needed)** · **[Help test](#testers-wanted)** · **[FAQ](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![The Kiwilaser Installer on Windows: the first page](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md)
+
 
 > **Looking for Pandora Box CFW testers!** Kiwilaser is now in **alpha** and needs owners of compatible Pandora arcade machines to help test hardware compatibility and
 > [report bugs](https://github.com/Kiwi-Laser/installer/issues). Expect rough edges, and keep your original card safe.
