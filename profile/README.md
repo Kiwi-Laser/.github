@@ -202,7 +202,7 @@ There are versions for CRT TVs and 15 kHz arcade monitors, but nobody has tested
 
 ### I already use Pandory. Can I use this?
 
-Yes, on a supported box. The installer asks if your card was patched by Pandory and then takes the untouched files from its backup. The Store can also update cards that still run Pandory.
+Yes, on a supported box. If Pandory already patched your card, the installer does not use the patched files. It takes your box's original files from the backup on that card. The Store can also update cards that still run Pandory.
 
 ### The screen stays black at the first start. Is it broken?
 
@@ -227,6 +227,10 @@ No commercial games are. You use the games from your own card and your own files
 ## No games, no ROMs
 
 Nothing here contains commercial games or the box maker's firmware. You use the files from your own card. Kiwilaser is a community project, not made or supported by the makers or sellers of these boxes.
+
+## Credits
+
+The start-up hook and the launcher are based on Team Pandory's `dxrepack` and `dxnative`, with our own changes. Thank you!
 
 ## License
 
