@@ -13,7 +13,7 @@ Looking for a Pandora Box **jailbreak**? This does that job, and nothing on your
 
 Compatible with selected Pandora Saga DX, Pandora Box DX and Pandora Box CX systems. [See the full list](#supported-pandoras-box-models).
 
-**[Walkthrough](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md)** · **[Download](https://github.com/Kiwi-Laser/installer/releases)** · **[Is my box supported?](#supported-pandoras-box-models)** · **[Ports and emulators](https://github.com/Kiwi-Laser/catalog)** · **[Speed](#measured-speed-on-a-real-box)** · **[Add games](#how-to-add-games-to-a-pandora-box)** · **[Controls](#controls-no-select-button-or-keyboard-needed)** · **[Help test](#testers-wanted)** · **[FAQ](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+**[Walkthrough](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md)** · **[Preview videos (scraping)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.md)** · **[Download](https://github.com/Kiwi-Laser/installer/releases)** · **[Is my box supported?](#supported-pandoras-box-models)** · **[Ports and emulators](https://github.com/Kiwi-Laser/catalog)** · **[Speed](#measured-speed-on-a-real-box)** · **[Add games](#how-to-add-games-to-a-pandora-box)** · **[Controls](#controls-no-select-button-or-keyboard-needed)** · **[Help test](#testers-wanted)** · **[FAQ](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![The Kiwilaser Installer on Windows: the first page](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md)
 

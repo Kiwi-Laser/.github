@@ -12,7 +12,7 @@
 
 兼容部分 Pandora Saga DX、Pandora Box DX 和 Pandora Box CX 机型。[查看完整列表](#supported-pandoras-box-models)。
 
-**[分步指南](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.zh-CN.md)** · **[下载](https://github.com/Kiwi-Laser/installer/releases)** · **[我的盒子受支持吗？](#supported-pandoras-box-models)** · **[移植游戏和模拟器](https://github.com/Kiwi-Laser/catalog)** · **[速度](#measured-speed-on-a-real-box)** · **[添加游戏](#how-to-add-games-to-a-pandora-box)** · **[操作](#controls-no-select-button-or-keyboard-needed)** · **[帮助测试](#testers-wanted)** · **[常见问题](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+**[分步指南](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.zh-CN.md)** · **[预览视频（抓取）](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.zh-CN.md)** · **[下载](https://github.com/Kiwi-Laser/installer/releases)** · **[我的盒子受支持吗？](#supported-pandoras-box-models)** · **[移植游戏和模拟器](https://github.com/Kiwi-Laser/catalog)** · **[速度](#measured-speed-on-a-real-box)** · **[添加游戏](#how-to-add-games-to-a-pandora-box)** · **[操作](#controls-no-select-button-or-keyboard-needed)** · **[帮助测试](#testers-wanted)** · **[常见问题](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![Windows 上的 Kiwilaser 安装程序：第一页](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.zh-CN.md)
 
