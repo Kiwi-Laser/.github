@@ -1,6 +1,6 @@
 # Kiwilaser – Custom Firmware for Pandora Box Arcade Systems
 
-<p align="center"><img src="https://raw.githubusercontent.com/Kiwi-Laser/.github/main/profile/banner.png" alt="Kiwi Laser: custom firmware for Linux Pandora's Box arcade consoles" width="820"></p>
+**English** · [Español](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.es.md) · [中文](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.zh-CN.md) · [Русский](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.ru.md)
 
 <p align="center"><b>Kiwi Laser is made by a Kiwi who is laser focused on improving Linux Pandora's boxes.</b></p>
 <p align="center"><a href="https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md"><b>&#9654; Start here: step-by-step walkthrough with pictures (Windows)</b></a></p>
