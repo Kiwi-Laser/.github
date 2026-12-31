@@ -261,7 +261,7 @@ Nada de aquí contiene juegos comerciales ni el firmware del fabricante de la ca
 
 ## Créditos
 
-El gancho de arranque y el lanzador se basan en `dxrepack` y `dxnative` de Team Pandory, con nuestros propios cambios. ¡Gracias!
+El gancho de arranque en los archivos de firmware de la caja se basa en `dxrepack` de Team Pandory, con nuestros propios cambios. Las tarjetas hechas antes de 2027 usan además un lanzador basado en su `dxnative`. ¡Gracias!
 
 ## Licencia
 

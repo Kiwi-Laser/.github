@@ -256,7 +256,7 @@ Nothing here contains commercial games or the box maker's firmware. You use the 
 
 ## Credits
 
-The start-up hook and the launcher are based on Team Pandory's `dxrepack` and `dxnative`, with our own changes. Thank you!
+The start-up hook in the box's firmware files is based on Team Pandory's `dxrepack`, with our own changes. Cards made before 2027 also use a launcher based on their `dxnative`. Thank you!
 
 ## License
 

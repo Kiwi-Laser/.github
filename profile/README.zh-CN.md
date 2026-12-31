@@ -261,7 +261,7 @@ Kiwilaser 处于 **alpha（测试）阶段**。目前只确认了一台盒子：
 
 ## 致谢
 
-启动钩子和启动器基于 Team Pandory 的 `dxrepack` 和 `dxnative`，并有我们自己的修改。谢谢！
+盒子固件文件中的启动钩子基于 Team Pandory 的 `dxrepack`，并有我们自己的修改。2027 年之前制作的卡还使用基于其 `dxnative` 的启动器。谢谢！
 
 ## 许可证
 
