@@ -12,7 +12,7 @@ Arranca desde su propia tarjeta SD o memoria USB, en lugar de su tarjeta origina
 
 Compatible con algunos modelos Pandora Saga DX, Pandora Box DX y Pandora Box CX. [Vea la lista completa](#supported-pandoras-box-models).
 
-**[Guía paso a paso](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.es.md)** · **[Vídeos de vista previa (scraping)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.es.md)** · **[Copiar juegos por la red](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.es.md)** · **[Descargar](https://github.com/Kiwi-Laser/installer/releases)** · **[¿Mi caja es compatible?](#supported-pandoras-box-models)** · **[Puertos y emuladores](https://github.com/Kiwi-Laser/catalog)** · **[Velocidad](#measured-speed-on-a-real-box)** · **[Añadir juegos](#how-to-add-games-to-a-pandora-box)** · **[Controles](#controls-no-select-button-or-keyboard-needed)** · **[Ayudar a probar](#testers-wanted)** · **[Preguntas frecuentes](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+**[Guía paso a paso](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.es.md)** · **[Vídeos de vista previa (scraping)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.es.md)** · **[Copiar juegos por la red](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.es.md)** · **[Descargar](https://github.com/Kiwi-Laser/installer/releases)** · **[¿Mi caja es compatible?](#supported-pandoras-box-models)** · **[Puertos y emuladores](https://github.com/Kiwi-Laser/catalog)** · **[Velocidad](#measured-speed-on-a-real-box)** · **[Añadir juegos](#how-to-add-games-to-a-pandora-box)** · **[Controles](#controls-no-select-button-or-keyboard-needed)** · **[Mando de Xbox](#xbox-controller)** · **[Ayudar a probar](#testers-wanted)** · **[Preguntas frecuentes](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![El instalador de Kiwilaser en Windows: la primera página](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.es.md)
 
@@ -129,6 +129,34 @@ En un juego de RetroArch, **mantenga pulsado Start** y luego pulse:
 En los juegos arcade, Start también mete la moneda. En MAME 2010, los dos botones Start juntos abren el menú propio de MAME.
 
 **En el menú de inicio:** elija un juego, pulse el botón 1 y mantenga Start hasta que se abra **GAME OPTIONS**. Allí elige el emulador para este juego o para todo el sistema, gira la imagen (TATE), añade un favorito o hace que el juego arranque al encender.
+
+<a id="xbox-controller"></a>
+### Mando de Xbox con cable USB
+
+Un mando de Xbox funciona sin configurar nada. No necesita el joystick ni los botones de la máquina. **Elija el juego con el mando:** entonces es el jugador 1, y un segundo mando es el jugador 2.
+
+| Mando de Xbox | En un juego | En el menú de inicio |
+|---|---|---|
+| Cruceta o stick izquierdo | joystick | moverse |
+| A | botón 1 | elegir |
+| B | botón 2 | volver |
+| X | botón 3 | |
+| Y | botón 4 | |
+| LB | botón 5 | una página arriba |
+| RB | botón 6 | una página abajo |
+| Start | Start, y la moneda en los juegos arcade | abrir el menú principal |
+| Back (View) | Select | |
+| **Botón Xbox** | **abrir o cerrar el menú** de RetroArch o MAME 2010 | |
+| **Back + Start a la vez** | **salir del juego** | |
+
+En un juego de RetroArch también puede **mantener pulsado Start** y pulsar A (guardado rápido), B (carga rápida), X (rebobinar), LB o RB (ranura de guardado).
+
+- **Necesita EmulationStation v82 o posterior.** Para actualizar: ponga la tarjeta en su PC, abra el instalador, elija **Store** e instale **EmulationStation, the menu**.
+- Mandos de Xbox 360, Xbox One, Xbox Series y otros mandos XInput, como muchos de 8BitDo, con cable USB. Bluetooth y el adaptador inalámbrico de Xbox One y Series no funcionan.
+- Si elige el juego con los botones de la máquina, los mandos son los jugadores 3 y 4 en los juegos que los tienen.
+- Algunos puertos tienen su propio menú y no reaccionan al botón Xbox.
+
+Probado en una Pandora Saga DX 5000 con un mando de Xbox 360. Otros mandos y el botón Xbox en MAME 2010 todavía no están probados.
 
 <a id="testers-wanted"></a>
 ## Se buscan probadores

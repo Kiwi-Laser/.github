@@ -12,7 +12,7 @@
 
 兼容部分 Pandora Saga DX、Pandora Box DX 和 Pandora Box CX 机型。[查看完整列表](#supported-pandoras-box-models)。
 
-**[分步指南](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.zh-CN.md)** · **[预览视频（抓取）](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.zh-CN.md)** · **[通过网络复制游戏](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.zh-CN.md)** · **[下载](https://github.com/Kiwi-Laser/installer/releases)** · **[我的盒子受支持吗？](#supported-pandoras-box-models)** · **[移植游戏和模拟器](https://github.com/Kiwi-Laser/catalog)** · **[速度](#measured-speed-on-a-real-box)** · **[添加游戏](#how-to-add-games-to-a-pandora-box)** · **[操作](#controls-no-select-button-or-keyboard-needed)** · **[帮助测试](#testers-wanted)** · **[常见问题](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+**[分步指南](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.zh-CN.md)** · **[预览视频（抓取）](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.zh-CN.md)** · **[通过网络复制游戏](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.zh-CN.md)** · **[下载](https://github.com/Kiwi-Laser/installer/releases)** · **[我的盒子受支持吗？](#supported-pandoras-box-models)** · **[移植游戏和模拟器](https://github.com/Kiwi-Laser/catalog)** · **[速度](#measured-speed-on-a-real-box)** · **[添加游戏](#how-to-add-games-to-a-pandora-box)** · **[操作](#controls-no-select-button-or-keyboard-needed)** · **[Xbox 手柄](#xbox-controller)** · **[帮助测试](#testers-wanted)** · **[常见问题](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![Windows 上的 Kiwilaser 安装程序：第一页](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.zh-CN.md)
 
@@ -129,6 +129,34 @@ Pandory 的卡也适用）。在 Windows 上构建 recomp 需要 WSL，即 Micro
 在街机游戏中，Start 同时也是投币。在 MAME 2010 中，两个 Start 键一起按会打开 MAME 自己的菜单。
 
 **在开始菜单中：** 选择一款游戏，按按钮 1 并按住 Start，直到 **GAME OPTIONS** 打开。在那里您可以为这款游戏或整个系统选择模拟器、旋转画面（TATE）、加入收藏，或让游戏在开机时自动启动。
+
+<a id="xbox-controller"></a>
+### 用 USB 线连接 Xbox 手柄
+
+Xbox 手柄无需任何设置即可使用，不需要机台上的摇杆和按键。**请用手柄选择游戏：** 这样它就是玩家 1，第二个手柄是玩家 2。
+
+| Xbox 手柄 | 在游戏中 | 在开始菜单中 |
+|---|---|---|
+| 十字键或左摇杆 | 摇杆 | 移动 |
+| A | 按钮 1 | 选择 |
+| B | 按钮 2 | 返回 |
+| X | 按钮 3 | |
+| Y | 按钮 4 | |
+| LB | 按钮 5 | 上一页 |
+| RB | 按钮 6 | 下一页 |
+| Start | Start，在街机游戏中同时投币 | 打开主菜单 |
+| Back（View） | Select | |
+| **Xbox 键** | **打开或关闭** RetroArch 或 MAME 2010 的**菜单** | |
+| **同时按 Back + Start** | **退出游戏** | |
+
+在 RetroArch 游戏中，您还可以**按住 Start**，再按 A（快速存档）、B（快速读档）、X（回退）、LB 或 RB（切换存档位）。
+
+- **需要 EmulationStation v82 或更新版本。** 更新方法：把卡插入电脑，打开安装程序，选择 **Store**，安装 **EmulationStation, the menu**。
+- 支持用 USB 线连接的 Xbox 360、Xbox One、Xbox Series 手柄和其他 XInput 手柄（例如许多 8BitDo 手柄）。不支持蓝牙，也不支持 Xbox One 和 Series 的无线适配器。
+- 如果用机台按键选择游戏，在支持 3 至 4 人的游戏中，手柄是玩家 3 和玩家 4。
+- 有些移植游戏有自己的菜单，对 Xbox 键没有反应。
+
+已在 Pandora Saga DX 5000 上用 Xbox 360 手柄测试。其他手柄，以及 Xbox 键在 MAME 2010 中的作用，尚未测试。
 
 <a id="testers-wanted"></a>
 ## 招募测试者

@@ -12,7 +12,7 @@
 
 Подходит для отдельных моделей Pandora Saga DX, Pandora Box DX и Pandora Box CX. [Полный список](#supported-pandoras-box-models).
 
-**[Инструкция](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.ru.md)** · **[Видео-превью (скрапинг)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.ru.md)** · **[Копирование игр по сети](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.ru.md)** · **[Скачать](https://github.com/Kiwi-Laser/installer/releases)** · **[Подходит ли моя приставка?](#supported-pandoras-box-models)** · **[Порты и эмуляторы](https://github.com/Kiwi-Laser/catalog)** · **[Скорость](#measured-speed-on-a-real-box)** · **[Добавить игры](#how-to-add-games-to-a-pandora-box)** · **[Управление](#controls-no-select-button-or-keyboard-needed)** · **[Помочь с тестами](#testers-wanted)** · **[Вопросы и ответы](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+**[Инструкция](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.ru.md)** · **[Видео-превью (скрапинг)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.ru.md)** · **[Копирование игр по сети](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.ru.md)** · **[Скачать](https://github.com/Kiwi-Laser/installer/releases)** · **[Подходит ли моя приставка?](#supported-pandoras-box-models)** · **[Порты и эмуляторы](https://github.com/Kiwi-Laser/catalog)** · **[Скорость](#measured-speed-on-a-real-box)** · **[Добавить игры](#how-to-add-games-to-a-pandora-box)** · **[Управление](#controls-no-select-button-or-keyboard-needed)** · **[Геймпад Xbox](#xbox-controller)** · **[Помочь с тестами](#testers-wanted)** · **[Вопросы и ответы](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![Установщик Kiwilaser в Windows: первая страница](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.ru.md)
 
@@ -129,6 +129,34 @@ Marvel vs. Capcom 2, Space Channel 5 и Unreal Tournament измерены с в
 В аркадных играх Start также опускает монету. В MAME 2010 обе кнопки Start вместе открывают собственное меню MAME.
 
 **В стартовом меню:** выберите игру, нажмите кнопку 1 и удерживайте Start, пока не откроется **GAME OPTIONS**. Там вы выбираете эмулятор для этой игры или для всей системы, поворачиваете картинку (TATE), добавляете игру в избранное или делаете так, чтобы игра запускалась при включении.
+
+<a id="xbox-controller"></a>
+### Геймпад Xbox по USB-кабелю
+
+Геймпад Xbox работает без настройки. Джойстик и кнопки автомата не нужны. **Выберите игру геймпадом:** тогда он будет игроком 1, а второй геймпад – игроком 2.
+
+| Геймпад Xbox | В игре | В стартовом меню |
+|---|---|---|
+| Крестовина или левый стик | джойстик | перемещение |
+| A | кнопка 1 | выбрать |
+| B | кнопка 2 | назад |
+| X | кнопка 3 | |
+| Y | кнопка 4 | |
+| LB | кнопка 5 | на страницу вверх |
+| RB | кнопка 6 | на страницу вниз |
+| Start | Start, а в аркадных играх и монета | открыть главное меню |
+| Back (View) | Select | |
+| **Кнопка Xbox** | **открыть или закрыть меню** RetroArch или MAME 2010 | |
+| **Back + Start вместе** | **выйти из игры** | |
+
+В игре RetroArch можно также **удерживать Start** и нажать A (быстрое сохранение), B (быстрая загрузка), X (перемотка), LB или RB (слот сохранения).
+
+- **Нужна EmulationStation v82 или новее.** Чтобы обновить: вставьте карту в компьютер, откройте установщик, выберите **Store** и установите **EmulationStation, the menu**.
+- Геймпады Xbox 360, Xbox One, Xbox Series и другие с XInput, например многие модели 8BitDo, по USB-кабелю. Bluetooth и беспроводной адаптер Xbox One и Series не работают.
+- Если выбрать игру кнопками автомата, геймпады будут игроками 3 и 4 в играх, где они есть.
+- У некоторых портов своё меню, и на кнопку Xbox они не реагируют.
+
+Проверено на Pandora Saga DX 5000 с геймпадом Xbox 360. Другие геймпады и кнопка Xbox в MAME 2010 ещё не проверены.
 
 <a id="testers-wanted"></a>
 ## Нужны тестировщики

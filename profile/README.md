@@ -13,7 +13,7 @@ Looking for a Pandora Box **jailbreak**? This does that job, and nothing on your
 
 Compatible with selected Pandora Saga DX, Pandora Box DX and Pandora Box CX systems. [See the full list](#supported-pandoras-box-models).
 
-**[Walkthrough](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md)** · **[Preview videos (scraping)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.md)** · **[Copy games over the network](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.md)** · **[Download](https://github.com/Kiwi-Laser/installer/releases)** · **[Is my box supported?](#supported-pandoras-box-models)** · **[Ports and emulators](https://github.com/Kiwi-Laser/catalog)** · **[Speed](#measured-speed-on-a-real-box)** · **[Add games](#how-to-add-games-to-a-pandora-box)** · **[Controls](#controls-no-select-button-or-keyboard-needed)** · **[Help test](#testers-wanted)** · **[FAQ](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+**[Walkthrough](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md)** · **[Preview videos (scraping)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.md)** · **[Copy games over the network](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.md)** · **[Download](https://github.com/Kiwi-Laser/installer/releases)** · **[Is my box supported?](#supported-pandoras-box-models)** · **[Ports and emulators](https://github.com/Kiwi-Laser/catalog)** · **[Speed](#measured-speed-on-a-real-box)** · **[Add games](#how-to-add-games-to-a-pandora-box)** · **[Controls](#controls-no-select-button-or-keyboard-needed)** · **[Xbox controller](#xbox-controller)** · **[Help test](#testers-wanted)** · **[FAQ](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![The Kiwilaser Installer on Windows: the first page](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.md)
 
@@ -127,6 +127,34 @@ In a RetroArch game, **hold Start**, then press:
 In arcade games Start also puts in the coin. In MAME 2010 both Start buttons together open MAME's own menu.
 
 **In the start menu:** choose a game, press button 1 and hold Start until **GAME OPTIONS** opens. There you choose the emulator for this game or for the whole system, turn the picture (TATE), add a favorite, or let the game start at switch-on.
+
+<a id="xbox-controller"></a>
+### Xbox controller on a USB cable
+
+An Xbox controller works without any setup. You do not need the joystick and buttons of the cabinet. **Choose the game with the controller:** then it is player 1, and a second controller is player 2.
+
+| Xbox controller | In a game | In the start menu |
+|---|---|---|
+| D-pad or left stick | joystick | move |
+| A | button 1 | choose |
+| B | button 2 | back |
+| X | button 3 | |
+| Y | button 4 | |
+| LB | button 5 | one page up |
+| RB | button 6 | one page down |
+| Start | Start, and the coin in arcade games | open the main menu |
+| Back (View) | Select | |
+| **Xbox button** | **open or close the menu** of RetroArch or MAME 2010 | |
+| **Back + Start together** | **quit the game** | |
+
+In a RetroArch game you can also **hold Start** and press A (quick save), B (quick load), X (rewind), LB or RB (save slot).
+
+- **Needs EmulationStation v82 or newer.** To update: put the card into your PC, open the installer, choose **Store** and install **EmulationStation, the menu**.
+- Xbox 360, Xbox One, Xbox Series and other XInput controllers, such as many from 8BitDo, on a USB cable. Bluetooth and the wireless adapter of Xbox One and Series do not work.
+- If you choose the game with the buttons of the cabinet, controllers are players 3 and 4 in games that have them.
+- Some ports have their own menu and do not react to the Xbox button.
+
+Tested on a Pandora Saga DX 5000 with an Xbox 360 controller. Other controllers, and the Xbox button in MAME 2010, are not tested yet.
 
 ## Testers wanted
 
