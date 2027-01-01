@@ -12,7 +12,7 @@ Arranca desde su propia tarjeta SD o memoria USB, en lugar de su tarjeta origina
 
 Compatible con algunos modelos Pandora Saga DX, Pandora Box DX y Pandora Box CX. [Vea la lista completa](#supported-pandoras-box-models).
 
-**[Guía paso a paso](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.es.md)** · **[Vídeos de vista previa (scraping)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.es.md)** · **[Descargar](https://github.com/Kiwi-Laser/installer/releases)** · **[¿Mi caja es compatible?](#supported-pandoras-box-models)** · **[Puertos y emuladores](https://github.com/Kiwi-Laser/catalog)** · **[Velocidad](#measured-speed-on-a-real-box)** · **[Añadir juegos](#how-to-add-games-to-a-pandora-box)** · **[Controles](#controls-no-select-button-or-keyboard-needed)** · **[Ayudar a probar](#testers-wanted)** · **[Preguntas frecuentes](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+**[Guía paso a paso](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.es.md)** · **[Vídeos de vista previa (scraping)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.es.md)** · **[Copiar juegos por la red](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.es.md)** · **[Descargar](https://github.com/Kiwi-Laser/installer/releases)** · **[¿Mi caja es compatible?](#supported-pandoras-box-models)** · **[Puertos y emuladores](https://github.com/Kiwi-Laser/catalog)** · **[Velocidad](#measured-speed-on-a-real-box)** · **[Añadir juegos](#how-to-add-games-to-a-pandora-box)** · **[Controles](#controls-no-select-button-or-keyboard-needed)** · **[Ayudar a probar](#testers-wanted)** · **[Preguntas frecuentes](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![El instalador de Kiwilaser en Windows: la primera página](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.es.md)
 
@@ -91,6 +91,8 @@ usan Pandory). Construir recomps en Windows necesita WSL, la parte de Linux de W
 ## Cómo añadir juegos a una Pandora Box
 
 El instalador copia los juegos de su tarjeta original. Para añadir los suyos, ponga la tarjeta kiwilaser en su PC, copie los archivos en la carpeta correcta y vuelva a encender la caja. Cree la carpeta si no existe.
+
+También puede dejar la tarjeta en la caja y [copiar juegos desde su PC con Windows por la red](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.es.md).
 
 | Juegos | Carpeta en la tarjeta |
 |---|---|

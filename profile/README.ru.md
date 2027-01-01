@@ -12,7 +12,7 @@
 
 Подходит для отдельных моделей Pandora Saga DX, Pandora Box DX и Pandora Box CX. [Полный список](#supported-pandoras-box-models).
 
-**[Инструкция](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.ru.md)** · **[Видео-превью (скрапинг)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.ru.md)** · **[Скачать](https://github.com/Kiwi-Laser/installer/releases)** · **[Подходит ли моя приставка?](#supported-pandoras-box-models)** · **[Порты и эмуляторы](https://github.com/Kiwi-Laser/catalog)** · **[Скорость](#measured-speed-on-a-real-box)** · **[Добавить игры](#how-to-add-games-to-a-pandora-box)** · **[Управление](#controls-no-select-button-or-keyboard-needed)** · **[Помочь с тестами](#testers-wanted)** · **[Вопросы и ответы](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+**[Инструкция](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.ru.md)** · **[Видео-превью (скрапинг)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.ru.md)** · **[Копирование игр по сети](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.ru.md)** · **[Скачать](https://github.com/Kiwi-Laser/installer/releases)** · **[Подходит ли моя приставка?](#supported-pandoras-box-models)** · **[Порты и эмуляторы](https://github.com/Kiwi-Laser/catalog)** · **[Скорость](#measured-speed-on-a-real-box)** · **[Добавить игры](#how-to-add-games-to-a-pandora-box)** · **[Управление](#controls-no-select-button-or-keyboard-needed)** · **[Помочь с тестами](#testers-wanted)** · **[Вопросы и ответы](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![Установщик Kiwilaser в Windows: первая страница](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.ru.md)
 
@@ -91,6 +91,8 @@ Marvel vs. Capcom 2, Space Channel 5 и Unreal Tournament измерены с в
 ## Как добавить игры на Pandora Box
 
 Установщик копирует игры с вашей исходной карты. Чтобы добавить свои, вставьте карту kiwilaser в компьютер, скопируйте файлы в нужную папку и снова включите приставку. Если папки нет, создайте её.
+
+Карту можно и не вынимать: [копируйте игры с компьютера Windows по сети](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.ru.md).
 
 | Игры | Папка на карте |
 |---|---|
