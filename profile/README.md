@@ -81,7 +81,7 @@ At 100 % the game and its sound run at the right speed. Two things keep it there
 1. Put your box's original SD card and an empty card or USB stick into a PC.
 2. [Download the **Kiwilaser Installer**](https://github.com/Kiwi-Laser/installer/releases) for Windows 10/11 or Linux and run it.
 3. Answer a few questions. It copies your games and makes the new card.
-4. Take the original card out of the box, put the kiwilaser card in, switch on.
+4. Switch the box off, take the original card out, put the kiwilaser card in and switch on.
 
 Ports, recomps and new versions come later, whenever you like: put the card into your PC, start the installer and choose **Store** (it also works for cards that still
 run Pandory). Building recomps on Windows needs WSL, Microsoft's Linux part of Windows. The installer sets it up; here is
@@ -126,7 +126,7 @@ In a RetroArch game, **hold Start**, then press:
 
 In arcade games Start also puts in the coin. In MAME 2010 both Start buttons together open MAME's own menu.
 
-**In the start menu:** choose a game, press button 1 and hold Start until **GAME OPTIONS** opens. There you choose the emulator for this game or for the whole system, turn the picture (TATE), add a favorite, or let the game start at switch-on.
+**In the start menu:** choose a game and press button 1, then hold Start until **GAME OPTIONS** opens. There you choose the emulator for this game or for the whole system, turn the picture (TATE), add a favorite, or let the game start at switch-on.
 
 <a id="xbox-controller"></a>
 ### Xbox controller on a USB cable
@@ -179,27 +179,27 @@ All of these are Linux boxes with the RK3128 chip whose SD card has `had.zip` an
 | Box | Board / firmware date | State |
 |---|---|---|
 | Pandora Saga DX 5000 |  | **Works** (tested on a real box) |
-| Pandora Saga DX Plus (v1) |  | **Should work**, not tested on a real box yet |
-| Pandora Saga DX Plus (v2) |  | **Should work**, not tested on a real box yet |
-| Pandora Saga DX 2 Plus | RK3128 V1.1 | **Should work**, not tested on a real box yet |
-| Pandora Saga DX 516 Vertical |  | **Should work**, not tested on a real box yet |
-| Pandora Saga DX Special JAMMA |  | **Should work**, not tested on a real box yet |
-| Pandora Box DX (v1, 32 GB), also called DX 1.1 | K6216, April 2020 | **Should work**, not tested on a real box yet. C64 emulator: needs its version of 2026-12-30 or newer, which the Store has |
-| Pandora Box DX 1.1 JAMMA |  | **Should work**, not tested on a real box yet |
-| Pandora Box DX 1.2 |  | **Should work**, not tested on a real box yet |
-| Pandora Box DX 1.3 (32 GB) | K6389, January 2021 | **Should work**, not tested on a real box yet |
-| Pandora Box DX 1.3 / King of Air 2 (32 GB) | K6392, January 2021 | **Should work**, not tested on a real box yet |
-| Pandora Box DX 1.3 Console Edition ("mini", 32 GB) | April 2021 | **Should work**, not tested on a real box yet |
-| Pandora Box DX 1.4 JAMMA (v1, 32 GB) | K6392, July 2021 | **Should work**, not tested on a real box yet |
-| Pandora Box DX 1.4 JAMMA (v2) |  | **Should work**, not tested on a real box yet |
-| Pandora Box DX 1.4 JAMMA (v3) |  | **Should work**, not tested on a real box yet |
-| Pandora Box DX 1.4 (v1) |  | **Should work**, not tested on a real box yet |
-| Pandora Box DX 1.4 (v2) |  | **Should work**, not tested on a real box yet |
-| Pandora Box EX |  | **Should work**, not tested on a real box yet |
-| Pandora Box CX 2800 | K6327, July 2020 | **Should work**, not tested on a real box yet |
-| Pandora Box CX 1.2 |  | **Should work**, not tested on a real box yet |
+| Pandora Saga DX Plus (v1) |  | Should work |
+| Pandora Saga DX Plus (v2) |  | Should work |
+| Pandora Saga DX 2 Plus | RK3128 V1.1 | Should work |
+| Pandora Saga DX 516 Vertical |  | Should work |
+| Pandora Saga DX Special JAMMA |  | Should work |
+| Pandora Box DX (v1, 32 GB), also called DX 1.1 | K6216, April 2020 | Should work. C64 emulator: needs its version of 2026-12-30 or newer, which the Store has |
+| Pandora Box DX 1.1 JAMMA |  | Should work |
+| Pandora Box DX 1.2 |  | Should work |
+| Pandora Box DX 1.3 (32 GB) | K6389, January 2021 | Should work |
+| Pandora Box DX 1.3 / King of Air 2 (32 GB) | K6392, January 2021 | Should work |
+| Pandora Box DX 1.3 Console Edition ("mini", 32 GB) | April 2021 | Should work |
+| Pandora Box DX 1.4 JAMMA (v1, 32 GB) | K6392, July 2021 | Should work |
+| Pandora Box DX 1.4 JAMMA (v2) |  | Should work |
+| Pandora Box DX 1.4 JAMMA (v3) |  | Should work |
+| Pandora Box DX 1.4 (v1) |  | Should work |
+| Pandora Box DX 1.4 (v2) |  | Should work |
+| Pandora Box EX |  | Should work |
+| Pandora Box CX 2800 | K6327, July 2020 | Should work |
+| Pandora Box CX 1.2 |  | Should work |
 
-"Should work" means: the installer recognises the files on that box's card and can make a kiwilaser card from them. This was only checked on a PC. Your original card is not changed, so you can always go back.
+"Should work" means: the installer recognises the files on that box's card and can make a kiwilaser card from them. This was only checked on a PC; nobody has tried it on a real box yet. Your original card is not changed, so you can always go back.
 If you have one of these boxes, please [tell us](https://github.com/Kiwi-Laser/installer/issues) how it went.
 
 The same box can be sold with other firmware. The installer checks your card first: if it does not know the files, it writes nothing and shows a few
@@ -274,7 +274,7 @@ Yes. Set **START AT BOOT** to on in the GAME OPTIONS of that game. When you quit
 
 ### Does it have RetroAchievements?
 
-They are built into RetroArch and switched off. You turn them on in RetroArch under Settings > Achievements. The box needs a network connection for them.
+Yes, for games that run in RetroArch. In the start menu choose **Start > RETROACHIEVEMENTS** and log in with your free account from [retroachievements.org](https://retroachievements.org). This needs EmulationStation v82 or newer, which the Store has, and a network connection. Logging in has not been tested on a real box yet.
 
 ### Are games or ROMs included?
 

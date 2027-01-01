@@ -2,7 +2,7 @@
 
 [English](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.md) · **Español** · [中文](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.zh-CN.md) · [Русский](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.ru.md)
 
-<p align="center"><b>Kiwi Laser lo hace un Kiwi que se ha propuesto, con total concentración, mejorar las cajas Pandora con Linux.</b></p>
+<p align="center"><b>Kiwi Laser lo hace un «kiwi» (neozelandés) concentrado como un láser en mejorar las cajas Pandora con Linux.</b></p>
 <p align="center"><a href="https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.es.md"><b>&#9654; Empiece aquí: guía paso a paso con imágenes (Windows)</b></a></p>
 
 **Kiwilaser es un firmware personalizado (CFW) de código abierto para máquinas arcade Pandora Box con Linux y procesador Rockchip RK3128.**
@@ -12,7 +12,7 @@ Arranca desde su propia tarjeta SD o memoria USB, en lugar de su tarjeta origina
 
 Compatible con algunos modelos Pandora Saga DX, Pandora Box DX y Pandora Box CX. [Vea la lista completa](#supported-pandoras-box-models).
 
-**[Guía paso a paso](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.es.md)** · **[Vídeos de vista previa (scraping)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.es.md)** · **[Copiar juegos por la red](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.es.md)** · **[Descargar](https://github.com/Kiwi-Laser/installer/releases)** · **[¿Mi caja es compatible?](#supported-pandoras-box-models)** · **[Puertos y emuladores](https://github.com/Kiwi-Laser/catalog)** · **[Velocidad](#measured-speed-on-a-real-box)** · **[Añadir juegos](#how-to-add-games-to-a-pandora-box)** · **[Controles](#controls-no-select-button-or-keyboard-needed)** · **[Mando de Xbox](#xbox-controller)** · **[Ayudar a probar](#testers-wanted)** · **[Preguntas frecuentes](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+**[Guía paso a paso](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.es.md)** · **[Vídeos de vista previa (scraping)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.es.md)** · **[Copiar juegos por la red](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.es.md)** · **[Descargar](https://github.com/Kiwi-Laser/installer/releases)** · **[¿Mi caja es compatible?](#supported-pandoras-box-models)** · **[Ports y emuladores](https://github.com/Kiwi-Laser/catalog)** · **[Velocidad](#measured-speed-on-a-real-box)** · **[Añadir juegos](#how-to-add-games-to-a-pandora-box)** · **[Controles](#controls-no-select-button-or-keyboard-needed)** · **[Mando de Xbox](#xbox-controller)** · **[Ayudar a probar](#testers-wanted)** · **[Preguntas frecuentes](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![El instalador de Kiwilaser en Windows: la primera página](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.es.md)
 
@@ -27,9 +27,9 @@ Compatible con algunos modelos Pandora Saga DX, Pandora Box DX y Pandora Box CX.
 - **RetroArch 1.22.2** con hasta 128 emuladores, estados guardados y rebobinado, y **MAME 2010** ajustado para esta caja.
 - Emuladores independientes para NES, SNES, Mega Drive, Neo Geo y C64, además de OpenBOR.
 - **La [Store](https://github.com/Kiwi-Laser/catalog)** (tienda), para una tarjeta ya terminada, con las versiones que consideramos estables:
-  - puertos como OpenTyrian, Prince of Persia, OpenJazz, OpenClaw, DOSBox y Amiberry. La mayoría necesita sus propios archivos de juego.
+  - ports como OpenTyrian, Prince of Persia, OpenJazz, OpenClaw, DOSBox y Amiberry. La mayoría necesita sus propios archivos de juego.
   - un emulador de **Dreamcast**, Reicast, para sus propios juegos. [Velocidad medida](#dreamcast-speed-reicast-emulator).
-  - recomps: juegos arcade convertidos en programas propios, construidos en su PC a partir de sus propias ROM. **Killer Instinct a 60 fps sin saltar fotogramas**, Killer Instinct 2 y hasta 96 juegos de CPS-1 y CPS-2.
+  - recomps: juegos arcade convertidos en programas propios, compilados en su PC a partir de sus propias ROM. **Killer Instinct a 60 fps sin saltar fotogramas**, Killer Instinct 2 y hasta 96 juegos de CPS-1 y CPS-2.
   - versiones más nuevas de todo lo que hay en la tarjeta.
 - Versiones para un **monitor normal** (VGA, HDMI) o para un **televisor CRT / monitor arcade de 15 kHz**. Las versiones CRT no se han probado en un CRT real.
 - **Más de 80 sistemas**, desde arcade, NES, SNES, Mega Drive y PlayStation hasta Amiga, C64, DOS y MSX. Elija el emulador para cada juego.
@@ -44,11 +44,11 @@ Medido en una Pandora Saga DX 5000 a 640x480. Su pantalla se refresca 59,5 veces
 |---|---|---|
 | Killer Instinct 1 y 2 | recomp | **59,5 fps en los 24 escenarios**, sin salto de fotogramas. Los primeros 15 segundos tras el inicio son más lentos |
 | 16 juegos de Capcom, entre ellos Alien vs. Predator, Cadillacs and Dinosaurs, Final Fight, Street Fighter II, The Punisher y X-Men: Children of the Atom | recomp | **59,6 fps**, todas las imágenes dibujadas |
-| Super Smash Bros. (Nintendo 64) | puerto | **59,4 a 59,7 fps** en los nueve escenarios, con cuatro luchadores |
-| Mario Kart 64 | puerto | **29,8 fps** con uno y con dos jugadores, sin omitir ninguna imagen. Es la velocidad completa: una imagen por cada dos refrescos |
-| Marvel vs. Capcom 2 | puerto | **59,3 fps** de media (versión arcade), **59,5 fps** (versión Dreamcast) |
-| Street Fighter III: New Generation | puerto | **velocidad completa**, con un pequeño tirón en algunos cambios de escena |
-| NBA Jam | puerto y recomp | **54,7 fps**, 0 de 6.600 imágenes omitidas, con un jugador. Es la velocidad completa: la propia placa arcade funciona a 54,7 |
+| Super Smash Bros. (Nintendo 64) | port | **59,4 a 59,7 fps** en los nueve escenarios, con cuatro luchadores |
+| Mario Kart 64 | port | **29,8 fps** con uno y con dos jugadores, sin omitir ninguna imagen. Es la velocidad completa: una imagen por cada dos refrescos |
+| Marvel vs. Capcom 2 | port | **59,3 fps** de media (versión arcade), **59,5 fps** (versión Dreamcast) |
+| Street Fighter III: New Generation | port | **velocidad completa**, con un pequeño tirón en algunos cambios de escena |
+| NBA Jam | port y recomp | **54,7 fps**, 0 de 6.600 imágenes omitidas, con un jugador. Es la velocidad completa: la propia placa arcade funciona a 54,7 |
 | Metal Slug 1, 2 y 5, The King of Fighters '98, Windjammers | Geolith, el emulador preciso de Neo Geo | **59,2 fps**, ninguna imagen omitida |
 | Turrican, The Chaos Engine, Lemmings | Amiberry (Amiga) | **velocidad completa** al jugar |
 
@@ -81,10 +81,10 @@ Al 100 % el juego y su sonido van a la velocidad correcta. Dos cosas lo mantiene
 1. Ponga la tarjeta SD original de su caja y una tarjeta vacía o una memoria USB en un PC.
 2. [Descargue el **Kiwilaser Installer**](https://github.com/Kiwi-Laser/installer/releases) para Windows 10/11 o Linux y ejecútelo.
 3. Responda unas pocas preguntas. Copia sus juegos y crea la tarjeta nueva.
-4. Saque la tarjeta original de la caja, ponga la tarjeta kiwilaser y encienda.
+4. Apague la caja, saque la tarjeta original, ponga la tarjeta kiwilaser y encienda.
 
-Los puertos, recomps y versiones nuevas pueden venir después, cuando quiera: ponga la tarjeta en su PC, abra el instalador y elija **Store** (también sirve para tarjetas que aún
-usan Pandory). Construir recomps en Windows necesita WSL, la parte de Linux de Windows de Microsoft. El instalador la configura; aquí está
+Los ports, recomps y versiones nuevas pueden venir después, cuando quiera: ponga la tarjeta en su PC, abra el instalador y elija **Store** (también sirve para tarjetas que aún
+usan Pandory). Para compilar recomps en Windows hace falta WSL, la función de Microsoft para usar programas de Linux en Windows. El instalador la configura; aquí está
 [lo que Windows le preguntará y por qué](https://github.com/Kiwi-Laser/installer#what-windows-will-ask-you-and-why) (en inglés).
 
 <a id="how-to-add-games-to-a-pandora-box"></a>
@@ -128,7 +128,7 @@ En un juego de RetroArch, **mantenga pulsado Start** y luego pulse:
 
 En los juegos arcade, Start también mete la moneda. En MAME 2010, los dos botones Start juntos abren el menú propio de MAME.
 
-**En el menú de inicio:** elija un juego, pulse el botón 1 y mantenga Start hasta que se abra **GAME OPTIONS**. Allí elige el emulador para este juego o para todo el sistema, gira la imagen (TATE), añade un favorito o hace que el juego arranque al encender.
+**En el menú de inicio:** elija un juego y pulse el botón 1; después mantenga pulsado Start hasta que se abra **GAME OPTIONS**. Allí elige el emulador para este juego o para todo el sistema, gira la imagen (TATE), añade un favorito o hace que el juego arranque al encender.
 
 <a id="xbox-controller"></a>
 ### Mando de Xbox con cable USB
@@ -154,7 +154,7 @@ En un juego de RetroArch también puede **mantener pulsado Start** y pulsar A (g
 - **Necesita EmulationStation v82 o posterior.** Para actualizar: ponga la tarjeta en su PC, abra el instalador, elija **Store** e instale **EmulationStation, the menu**.
 - Mandos de Xbox 360, Xbox One, Xbox Series y otros mandos XInput, como muchos de 8BitDo, con cable USB. Bluetooth y el adaptador inalámbrico de Xbox One y Series no funcionan.
 - Si elige el juego con los botones de la máquina, los mandos son los jugadores 3 y 4 en los juegos que los tienen.
-- Algunos puertos tienen su propio menú y no reaccionan al botón Xbox.
+- Algunos ports tienen su propio menú y no reaccionan al botón Xbox.
 
 Probado en una Pandora Saga DX 5000 con un mando de Xbox 360. Otros mandos y el botón Xbox en MAME 2010 todavía no están probados.
 
@@ -163,7 +163,7 @@ Probado en una Pandora Saga DX 5000 con un mando de Xbox 360. Otros mandos y el 
 
 Kiwilaser está en **alfa**. Hasta ahora hay una caja confirmada, la Pandora Saga DX 5000. Todos los demás modelos de la tabla de abajo necesitan su primer probador, y puede ser usted.
 
-**Los más buscados:** cualquier Pandora Box DX, CX o EX, los demás Saga DX, placas JAMMA, un televisor CRT o monitor arcade de 15 kHz, y cualquiera que pueda construir recomps en Windows.
+**Los más buscados:** cualquier Pandora Box DX, CX o EX, los demás Saga DX, placas JAMMA, un televisor CRT o monitor arcade de 15 kHz, y cualquiera que pueda compilar recomps en Windows.
 
 1. Cree una tarjeta con el [instalador](https://github.com/Kiwi-Laser/installer/releases). Su tarjeta original solo se lee.
 2. Arranque la caja con ella. Pruebe el menú, los botones, el sonido y algunos juegos.
@@ -183,27 +183,27 @@ Todas son cajas Linux con el chip RK3128 cuya tarjeta SD tiene `had.zip` y `hadc
 | Caja | Placa / fecha del firmware | Estado |
 |---|---|---|
 | Pandora Saga DX 5000 |  | **Funciona** (probado en una caja real) |
-| Pandora Saga DX Plus (v1) |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Saga DX Plus (v2) |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Saga DX 2 Plus | RK3128 V1.1 | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Saga DX 516 Vertical |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Saga DX Special JAMMA |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box DX (v1, 32 GB), también llamada DX 1.1 | K6216, abril de 2020 | **Debería funcionar**, todavía no probado en una caja real. Emulador de C64: necesita su versión del 30-12-2026 o más nueva, que está en la Store |
-| Pandora Box DX 1.1 JAMMA |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box DX 1.2 |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box DX 1.3 (32 GB) | K6389, enero de 2021 | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box DX 1.3 / King of Air 2 (32 GB) | K6392, enero de 2021 | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box DX 1.3 Console Edition ("mini", 32 GB) | abril de 2021 | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box DX 1.4 JAMMA (v1, 32 GB) | K6392, julio de 2021 | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box DX 1.4 JAMMA (v2) |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box DX 1.4 JAMMA (v3) |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box DX 1.4 (v1) |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box DX 1.4 (v2) |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box EX |  | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box CX 2800 | K6327, julio de 2020 | **Debería funcionar**, todavía no probado en una caja real |
-| Pandora Box CX 1.2 |  | **Debería funcionar**, todavía no probado en una caja real |
+| Pandora Saga DX Plus (v1) |  | Debería funcionar |
+| Pandora Saga DX Plus (v2) |  | Debería funcionar |
+| Pandora Saga DX 2 Plus | RK3128 V1.1 | Debería funcionar |
+| Pandora Saga DX 516 Vertical |  | Debería funcionar |
+| Pandora Saga DX Special JAMMA |  | Debería funcionar |
+| Pandora Box DX (v1, 32 GB), también llamada DX 1.1 | K6216, abril de 2020 | Debería funcionar. Emulador de C64: necesita su versión del 30-12-2026 o más nueva, que está en la Store |
+| Pandora Box DX 1.1 JAMMA |  | Debería funcionar |
+| Pandora Box DX 1.2 |  | Debería funcionar |
+| Pandora Box DX 1.3 (32 GB) | K6389, enero de 2021 | Debería funcionar |
+| Pandora Box DX 1.3 / King of Air 2 (32 GB) | K6392, enero de 2021 | Debería funcionar |
+| Pandora Box DX 1.3 Console Edition ("mini", 32 GB) | abril de 2021 | Debería funcionar |
+| Pandora Box DX 1.4 JAMMA (v1, 32 GB) | K6392, julio de 2021 | Debería funcionar |
+| Pandora Box DX 1.4 JAMMA (v2) |  | Debería funcionar |
+| Pandora Box DX 1.4 JAMMA (v3) |  | Debería funcionar |
+| Pandora Box DX 1.4 (v1) |  | Debería funcionar |
+| Pandora Box DX 1.4 (v2) |  | Debería funcionar |
+| Pandora Box EX |  | Debería funcionar |
+| Pandora Box CX 2800 | K6327, julio de 2020 | Debería funcionar |
+| Pandora Box CX 1.2 |  | Debería funcionar |
 
-"Debería funcionar" significa: el instalador reconoce los archivos de la tarjeta de esa caja y puede crear una tarjeta kiwilaser a partir de ellos. Esto solo se comprobó en un PC. Su tarjeta original no se modifica, así que siempre puede volver atrás.
+"Debería funcionar" significa: el instalador reconoce los archivos de la tarjeta de esa caja y puede crear una tarjeta kiwilaser a partir de ellos. Esto solo se comprobó en un PC; nadie lo ha probado todavía en una caja real. Su tarjeta original no se modifica, así que siempre puede volver atrás.
 Si tiene una de estas cajas, por favor [cuéntenos](https://github.com/Kiwi-Laser/installer/issues) cómo le fue.
 
 La misma caja puede venderse con otro firmware. El instalador comprueba primero su tarjeta: si no conoce los archivos, no escribe nada y muestra unas
@@ -221,7 +221,7 @@ Leído de una Pandora Saga DX 5000. Todas las cajas compatibles usan el mismo ch
 | | |
 |---|---|
 | Chip | Rockchip RK3128: cuatro núcleos ARM Cortex-A7 (32 bits, con NEON) |
-| Gráficos | ARM Mali-400, OpenGL ES 2.0. Normalmente funciona a 200 MHz; nuestros puertos 3D más nuevos lo suben a 480 MHz mientras juega |
+| Gráficos | ARM Mali-400, OpenGL ES 2.0. Normalmente funciona a 200 MHz; nuestros ports 3D más nuevos lo suben a 480 MHz mientras juega |
 | Memoria | 256 MB, unos 165 MB libres cuando arranca un juego |
 | Sistema | Linux 4.4, glibc 2.26, SDL 2.0.7 |
 | Imagen | 640x480 es lo que probamos en la caja. 1280x720 se comprobó sobre todo solo en un PC |
@@ -231,7 +231,7 @@ Leído de una Pandora Saga DX 5000. Todas las cajas compatibles usan el mismo ch
 
 ### ¿Es esto un jailbreak de Pandora's Box?
 
-Hace lo que la mayoría entiende por eso: deja que la caja ejecute otro software, como RetroArch, EmulationStation y puertos. El nombre habitual es firmware personalizado, o CFW. Nada de su tarjeta original se modifica, porque Kiwilaser arranca desde su propia tarjeta SD o memoria USB.
+Hace lo que la mayoría entiende por eso: deja que la caja ejecute otro software, como RetroArch, EmulationStation y ports. El nombre habitual es firmware personalizado, o CFW. Nada de su tarjeta original se modifica, porque Kiwilaser arranca desde su propia tarjeta SD o memoria USB.
 
 ### ¿Pueden funcionar RetroArch o EmulationStation en una Pandora Box DX?
 
@@ -243,7 +243,7 @@ El instalador solo lee su tarjeta SD original, y Kiwilaser funciona desde una ta
 
 ### ¿Puede una Pandora Box ejecutar Killer Instinct a toda velocidad?
 
-Sí. Con el recomp de Killer Instinct de la Store funciona a 60 fps sin saltar fotogramas: medimos 59,5 fps, la frecuencia de refresco de la pantalla, en los 24 escenarios de los dos juegos. Necesita sus propios `kinst.zip` y `kinst.chd`, y el instalador construye el juego en su PC.
+Sí. Con el recomp de Killer Instinct de la Store funciona a 60 fps sin saltar fotogramas: medimos 59,5 fps, la frecuencia de refresco de la pantalla, en los 24 escenarios de los dos juegos. Necesita sus propios `kinst.zip` y `kinst.chd`, y el instalador compila el juego en su PC.
 
 ### ¿Mi Pandora Box es Linux o Android?
 
@@ -275,11 +275,11 @@ Es el aviso legal de MAME, que se muestra la primera vez que se inicia cada jueg
 
 ### ¿Puede un juego arrancar solo al encender?
 
-Sí. Ponga **START AT BOOT** en sí en las GAME OPTIONS de ese juego. Al salir, se abre el menú. Para saltarse el juego una vez, mantenga pulsado Start mientras enciende.
+Sí. Ponga **START AT BOOT** en **on** en las GAME OPTIONS de ese juego. Al salir, se abre el menú. Para saltarse el juego una vez, mantenga pulsado Start mientras enciende.
 
 ### ¿Tiene RetroAchievements?
 
-Están integrados en RetroArch y desactivados. Los activa en RetroArch en Settings > Achievements. La caja necesita conexión de red para ellos.
+Sí, para los juegos que funcionan en RetroArch. En el menú de inicio elija **Start > RETROACHIEVEMENTS** e inicie sesión con su cuenta gratuita de [retroachievements.org](https://retroachievements.org). Necesita EmulationStation v82 o posterior, que está en la Store, y conexión de red. El inicio de sesión todavía no se ha probado en una caja real.
 
 ### ¿Se incluyen juegos o ROM?
 
@@ -291,8 +291,8 @@ Nada de aquí contiene juegos comerciales ni el firmware del fabricante de la ca
 
 ## Créditos
 
-El gancho de arranque en los archivos de firmware de la caja se basa en `dxrepack` de Team Pandory, con nuestros propios cambios. Las tarjetas hechas antes de 2027 usan además un lanzador basado en su `dxnative`. ¡Gracias!
+El mecanismo de arranque en los archivos de firmware de la caja se basa en `dxrepack` de Team Pandory, con nuestros propios cambios. Las tarjetas hechas antes de 2027 usan además un lanzador basado en su `dxnative`. ¡Gracias!
 
 ## Licencia
 
-El código propio de Kiwilaser tiene la licencia [GNU General Public License v3.0](https://github.com/Kiwi-Laser/installer/blob/main/LICENSE) (GPL-3.0). Los emuladores, puertos y otro software de terceros conservan sus propias licencias.
+El código propio de Kiwilaser tiene la licencia [GNU General Public License v3.0](https://github.com/Kiwi-Laser/installer/blob/main/LICENSE) (GPL-3.0). Los emuladores, ports y otro software de terceros conservan sus propias licencias.

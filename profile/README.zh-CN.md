@@ -2,7 +2,7 @@
 
 [English](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.md) · [Español](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.es.md) · **中文** · [Русский](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.ru.md)
 
-<p align="center"><b>Kiwi Laser 由一位像激光一样专注的 Kiwi 制作，目标是改进基于 Linux 的 Pandora 盒子。</b></p>
+<p align="center"><b>Kiwi Laser 由一位像激光一样专注的 Kiwi（新西兰人）制作，目标是改进基于 Linux 的 Pandora 盒子。</b></p>
 <p align="center"><a href="https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.zh-CN.md"><b>&#9654; 从这里开始：带图片的分步指南（Windows）</b></a></p>
 
 **Kiwilaser 是一个开源自定义固件（CFW），适用于采用 Rockchip RK3128 处理器、基于 Linux 的 Pandora Box 街机盒子。**
@@ -29,7 +29,7 @@
 - **[Store](https://github.com/Kiwi-Laser/catalog)**（商店），用于已经做好的卡，提供我们认为稳定的版本：
   - 移植游戏，例如 OpenTyrian、Prince of Persia、OpenJazz、OpenClaw、DOSBox 和 Amiberry。大多数需要您自己的游戏文件。
   - **Dreamcast** 模拟器 Reicast，用于您自己的游戏。[实测速度](#dreamcast-speed-reicast-emulator)。
-  - recomp（重制游戏）：把街机游戏变成独立程序，在您的电脑上用您自己的 ROM 构建。**Killer Instinct 以 60 fps 运行且不跳帧**，还有 Killer Instinct 2 和多达 96 款 CPS-1、CPS-2 游戏。
+  - recomp（重新编译的游戏）：把街机游戏变成独立程序，在您的电脑上用您自己的 ROM 构建。**Killer Instinct 以 60 fps 运行且不跳帧**，还有 Killer Instinct 2 和多达 96 款 CPS-1、CPS-2 游戏。
   - 卡上所有内容的新版本。
 - 提供适用于**普通显示器**（VGA、HDMI）或 **CRT 电视 / 15 kHz 街机显示器**的版本。CRT 版本尚未在真实 CRT 上测试。
 - **80 多个系统**，从街机、NES、SNES、Mega Drive、PlayStation 到 Amiga、C64、DOS 和 MSX。每款游戏都可以选择模拟器。
@@ -81,10 +81,10 @@ Marvel vs. Capcom 2、Space Channel 5 和 Unreal Tournament 用版本 [pandorydx
 1. 把盒子的原始 SD 卡和一张空卡（或 U 盘）插入电脑。
 2. [下载 **Kiwilaser Installer**](https://github.com/Kiwi-Laser/installer/releases)（Windows 10/11 或 Linux 版）并运行。
 3. 回答几个问题。它会复制您的游戏并制作新卡。
-4. 把原始卡从盒子里取出，插入 kiwilaser 卡，开机。
+4. 关闭盒子电源，取出原始卡，插入 kiwilaser 卡，再开机。
 
 移植游戏、recomp 和新版本可以以后随时添加：把卡插入电脑，启动安装程序，选择 **Store**（对仍在运行
-Pandory 的卡也适用）。在 Windows 上构建 recomp 需要 WSL，即 Microsoft 在 Windows 中提供的 Linux 部分。安装程序会为您设置；这里是
+Pandory 的卡也适用）。在 Windows 上构建 recomp 需要 WSL，即 Microsoft 提供的、在 Windows 中运行 Linux 程序的功能。安装程序会为您设置；这里是
 [Windows 会问什么，以及为什么](https://github.com/Kiwi-Laser/installer#what-windows-will-ask-you-and-why)（英文）。
 
 <a id="how-to-add-games-to-a-pandora-box"></a>
@@ -128,7 +128,7 @@ Pandory 的卡也适用）。在 Windows 上构建 recomp 需要 WSL，即 Micro
 
 在街机游戏中，Start 同时也是投币。在 MAME 2010 中，两个 Start 键一起按会打开 MAME 自己的菜单。
 
-**在开始菜单中：** 选择一款游戏，按按钮 1 并按住 Start，直到 **GAME OPTIONS** 打开。在那里您可以为这款游戏或整个系统选择模拟器、旋转画面（TATE）、加入收藏，或让游戏在开机时自动启动。
+**在开始菜单中：** 选择一款游戏并按下按钮 1，然后按住 Start，直到 **GAME OPTIONS** 打开。在那里您可以为这款游戏或整个系统选择模拟器、旋转画面（TATE）、加入收藏，或让游戏在开机时自动启动。
 
 <a id="xbox-controller"></a>
 ### 用 USB 线连接 Xbox 手柄
@@ -183,27 +183,27 @@ Kiwilaser 处于 **alpha（测试）阶段**。目前只确认了一台盒子：
 | 盒子 | 主板 / 固件日期 | 状态 |
 |---|---|---|
 | Pandora Saga DX 5000 |  | **可用**（已在真实盒子上测试） |
-| Pandora Saga DX Plus (v1) |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Saga DX Plus (v2) |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Saga DX 2 Plus | RK3128 V1.1 | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Saga DX 516 Vertical |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Saga DX Special JAMMA |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box DX (v1, 32 GB), 也叫 DX 1.1 | K6216, 2020 年 4 月 | **应该可用**，尚未在真实盒子上测试. C64 模拟器：需要 2026-12-30 或更新的版本，Store 里有 |
-| Pandora Box DX 1.1 JAMMA |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box DX 1.2 |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box DX 1.3 (32 GB) | K6389, 2021 年 1 月 | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box DX 1.3 / King of Air 2 (32 GB) | K6392, 2021 年 1 月 | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box DX 1.3 Console Edition ("mini", 32 GB) | 2021 年 4 月 | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box DX 1.4 JAMMA (v1, 32 GB) | K6392, 2021 年 7 月 | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box DX 1.4 JAMMA (v2) |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box DX 1.4 JAMMA (v3) |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box DX 1.4 (v1) |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box DX 1.4 (v2) |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box EX |  | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box CX 2800 | K6327, 2020 年 7 月 | **应该可用**，尚未在真实盒子上测试 |
-| Pandora Box CX 1.2 |  | **应该可用**，尚未在真实盒子上测试 |
+| Pandora Saga DX Plus (v1) |  | 应该可用 |
+| Pandora Saga DX Plus (v2) |  | 应该可用 |
+| Pandora Saga DX 2 Plus | RK3128 V1.1 | 应该可用 |
+| Pandora Saga DX 516 Vertical |  | 应该可用 |
+| Pandora Saga DX Special JAMMA |  | 应该可用 |
+| Pandora Box DX (v1, 32 GB)，也叫 DX 1.1 | K6216, 2020 年 4 月 | 应该可用。C64 模拟器：需要 2026-12-30 或更新的版本，Store 里有 |
+| Pandora Box DX 1.1 JAMMA |  | 应该可用 |
+| Pandora Box DX 1.2 |  | 应该可用 |
+| Pandora Box DX 1.3 (32 GB) | K6389, 2021 年 1 月 | 应该可用 |
+| Pandora Box DX 1.3 / King of Air 2 (32 GB) | K6392, 2021 年 1 月 | 应该可用 |
+| Pandora Box DX 1.3 Console Edition ("mini", 32 GB) | 2021 年 4 月 | 应该可用 |
+| Pandora Box DX 1.4 JAMMA (v1, 32 GB) | K6392, 2021 年 7 月 | 应该可用 |
+| Pandora Box DX 1.4 JAMMA (v2) |  | 应该可用 |
+| Pandora Box DX 1.4 JAMMA (v3) |  | 应该可用 |
+| Pandora Box DX 1.4 (v1) |  | 应该可用 |
+| Pandora Box DX 1.4 (v2) |  | 应该可用 |
+| Pandora Box EX |  | 应该可用 |
+| Pandora Box CX 2800 | K6327, 2020 年 7 月 | 应该可用 |
+| Pandora Box CX 1.2 |  | 应该可用 |
 
-“应该可用”的意思是：安装程序能识别该盒子卡上的文件，并能据此制作 kiwilaser 卡。这只在电脑上检查过。您的原始卡不会被改动，所以随时可以回到原来的状态。
+“应该可用”的意思是：安装程序能识别该盒子卡上的文件，并能据此制作 kiwilaser 卡。这只在电脑上检查过，还没有人在真实盒子上试过。您的原始卡不会被改动，所以随时可以回到原来的状态。
 如果您有其中一款盒子，请[告诉我们](https://github.com/Kiwi-Laser/installer/issues)结果如何。
 
 同一款盒子也可能搭载其他固件。安装程序会先检查您的卡：如果不认识这些文件，它不会写入任何内容，并会显示几行
@@ -255,7 +255,7 @@ Kiwilaser 处于 **alpha（测试）阶段**。目前只确认了一台盒子：
 
 ### 卡或 U 盘必须是 FAT32 吗？可以用 USB 吗？
 
-两者都可以。安装程序可以帮您格式化卡或 U 盘，容量超过 32 GB 也可以。这会清空它。从 USB 启动时，请先取出原始 SD 卡：盒子会先读 SD 卡槽，再读 USB。
+必须是 FAT32；USB 也可以用。安装程序可以帮您格式化卡或 U 盘，容量超过 32 GB 也可以。这会清空它。从 USB 启动时，请先取出原始 SD 卡：盒子会先读 SD 卡槽，再读 USB。
 
 ### 能在 CRT 或 JAMMA 街机柜上用吗？
 
@@ -279,7 +279,7 @@ Kiwilaser 处于 **alpha（测试）阶段**。目前只确认了一台盒子：
 
 ### 有 RetroAchievements 吗？
 
-它们内置于 RetroArch，默认关闭。在 RetroArch 的 Settings > Achievements 中开启。盒子需要网络连接才能使用。
+有，适用于在 RetroArch 中运行的游戏。在开始菜单中选择 **Start > RETROACHIEVEMENTS**，用您在 [retroachievements.org](https://retroachievements.org) 的免费账号登录。需要 EmulationStation v82 或更新版本（Store 里有）和网络连接。登录功能尚未在真实盒子上测试。
 
 ### 包含游戏或 ROM 吗？
 
@@ -291,7 +291,7 @@ Kiwilaser 处于 **alpha（测试）阶段**。目前只确认了一台盒子：
 
 ## 致谢
 
-盒子固件文件中的启动钩子基于 Team Pandory 的 `dxrepack`，并有我们自己的修改。2027 年之前制作的卡还使用基于其 `dxnative` 的启动器。谢谢！
+盒子固件文件中的启动机制基于 Team Pandory 的 `dxrepack`，并有我们自己的修改。2027 年之前制作的卡还使用基于其 `dxnative` 的启动器。谢谢！
 
 ## 许可证
 

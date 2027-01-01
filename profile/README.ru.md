@@ -2,7 +2,7 @@
 
 [English](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.md) · [Español](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.es.md) · [中文](https://github.com/Kiwi-Laser/.github/blob/main/profile/README.zh-CN.md) · **Русский**
 
-<p align="center"><b>Kiwi Laser делает Киви, который с лазерной точностью занят улучшением приставок Pandora на Linux.</b></p>
+<p align="center"><b>Kiwi Laser делает «киви» (новозеландец), который с лазерной точностью занят улучшением приставок Pandora на Linux.</b></p>
 <p align="center"><a href="https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.ru.md"><b>&#9654; Начните здесь: пошаговая инструкция с картинками (Windows)</b></a></p>
 
 **Kiwilaser – это кастомная прошивка (CFW) с открытым кодом для аркадных приставок Pandora Box на Linux с процессором Rockchip RK3128.**
@@ -12,11 +12,11 @@
 
 Подходит для отдельных моделей Pandora Saga DX, Pandora Box DX и Pandora Box CX. [Полный список](#supported-pandoras-box-models).
 
-**[Инструкция](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.ru.md)** · **[Видео-превью (скрапинг)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.ru.md)** · **[Копирование игр по сети](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.ru.md)** · **[Скачать](https://github.com/Kiwi-Laser/installer/releases)** · **[Подходит ли моя приставка?](#supported-pandoras-box-models)** · **[Порты и эмуляторы](https://github.com/Kiwi-Laser/catalog)** · **[Скорость](#measured-speed-on-a-real-box)** · **[Добавить игры](#how-to-add-games-to-a-pandora-box)** · **[Управление](#controls-no-select-button-or-keyboard-needed)** · **[Геймпад Xbox](#xbox-controller)** · **[Помочь с тестами](#testers-wanted)** · **[Вопросы и ответы](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
+**[Инструкция](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.ru.md)** · **[Видеопревью (скрапинг)](https://github.com/Kiwi-Laser/installer/blob/main/SCRAPING.ru.md)** · **[Копирование игр по сети](https://github.com/Kiwi-Laser/installer/blob/main/NETWORK-FOLDER.ru.md)** · **[Скачать](https://github.com/Kiwi-Laser/installer/releases)** · **[Подходит ли моя приставка?](#supported-pandoras-box-models)** · **[Порты и эмуляторы](https://github.com/Kiwi-Laser/catalog)** · **[Скорость](#measured-speed-on-a-real-box)** · **[Добавить игры](#how-to-add-games-to-a-pandora-box)** · **[Управление](#controls-no-select-button-or-keyboard-needed)** · **[Геймпад Xbox](#xbox-controller)** · **[Помочь с тестами](#testers-wanted)** · **[Вопросы и ответы](#faq)** · **[Discord](https://discord.gg/cmaTfVmf9S)**
 
 [![Установщик Kiwilaser в Windows: первая страница](https://raw.githubusercontent.com/Kiwi-Laser/installer/main/screenshots/windows-installer-welcome.png)](https://github.com/Kiwi-Laser/installer/blob/main/WALKTHROUGH.ru.md)
 
-> **Ищем тестировщиков CFW для Pandora Box!** Kiwilaser сейчас в стадии **alpha** и нуждается в владельцах совместимых аркадных приставок Pandora, которые помогут проверить совместимость с железом и
+> **Ищем тестировщиков CFW для Pandora Box!** Kiwilaser сейчас в стадии **alpha** и нуждается во владельцах совместимых аркадных приставок Pandora, которые помогут проверить совместимость с железом и
 > [сообщать об ошибках](https://github.com/Kiwi-Laser/installer/issues). Возможны шероховатости, поэтому берегите исходную карту.
 
 💬 **Вопросы, отзывы, отчёты о тестах?** Присоединяйтесь к сообществу в **[Discord](https://discord.gg/cmaTfVmf9S)**.
@@ -24,7 +24,7 @@
 ## Что добавляет кастомная прошивка
 
 - **EmulationStation** как стартовое меню, игры разложены по системам. Поиск, избранное, недавние игры, видеопревью, а игра может запускаться сама при включении.
-- **RetroArch 1.22.2** со 128 эмуляторами, сохранениями состояния и перемоткой, а также **MAME 2010**, настроенный для этой приставки.
+- **RetroArch 1.22.2** с эмуляторами (до 128), сохранениями состояния и перемоткой, а также **MAME 2010**, настроенный для этой приставки.
 - Отдельные эмуляторы для NES, SNES, Mega Drive, Neo Geo и C64, а также OpenBOR.
 - **[Store](https://github.com/Kiwi-Laser/catalog)** (магазин) для готовой карты, с версиями, которые мы считаем стабильными:
   - порты, такие как OpenTyrian, Prince of Persia, OpenJazz, OpenClaw, DOSBox и Amiberry. Большинству нужны ваши собственные файлы игр.
@@ -81,10 +81,10 @@ Marvel vs. Capcom 2, Space Channel 5 и Unreal Tournament измерены с в
 1. Вставьте в компьютер исходную SD-карту вашей приставки и пустую карту или флешку USB.
 2. [Скачайте **Kiwilaser Installer**](https://github.com/Kiwi-Laser/installer/releases) для Windows 10/11 или Linux и запустите его.
 3. Ответьте на несколько вопросов. Он скопирует ваши игры и создаст новую карту.
-4. Выньте исходную карту из приставки, вставьте карту kiwilaser и включите.
+4. Выключите приставку, выньте исходную карту, вставьте карту kiwilaser и включите.
 
 Порты, рекомпы и новые версии можно добавить позже, когда захотите: вставьте карту в компьютер, запустите установщик и выберите **Store** (это работает и для карт, которые ещё
-работают на Pandory). Для сборки рекомпов в Windows нужен WSL – часть Linux в Windows от Microsoft. Установщик настроит его сам; вот
+работают на Pandory). Для сборки рекомпов в Windows нужен WSL – функция Microsoft для запуска программ Linux в Windows. Установщик настроит его сам; вот
 [что спросит Windows и зачем](https://github.com/Kiwi-Laser/installer#what-windows-will-ask-you-and-why) (на английском).
 
 <a id="how-to-add-games-to-a-pandora-box"></a>
@@ -128,7 +128,7 @@ Marvel vs. Capcom 2, Space Channel 5 и Unreal Tournament измерены с в
 
 В аркадных играх Start также опускает монету. В MAME 2010 обе кнопки Start вместе открывают собственное меню MAME.
 
-**В стартовом меню:** выберите игру, нажмите кнопку 1 и удерживайте Start, пока не откроется **GAME OPTIONS**. Там вы выбираете эмулятор для этой игры или для всей системы, поворачиваете картинку (TATE), добавляете игру в избранное или делаете так, чтобы игра запускалась при включении.
+**В стартовом меню:** выберите игру и нажмите кнопку 1, затем удерживайте Start, пока не откроется **GAME OPTIONS**. Там вы выбираете эмулятор для этой игры или для всей системы, поворачиваете картинку (TATE), добавляете игру в избранное или делаете так, чтобы игра запускалась при включении.
 
 <a id="xbox-controller"></a>
 ### Геймпад Xbox по USB-кабелю
@@ -183,27 +183,27 @@ Kiwilaser в стадии **alpha**. Пока подтверждена одна 
 | Приставка | Плата / дата прошивки | Состояние |
 |---|---|---|
 | Pandora Saga DX 5000 |  | **Работает** (проверено на настоящей приставке) |
-| Pandora Saga DX Plus (v1) |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Saga DX Plus (v2) |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Saga DX 2 Plus | RK3128 V1.1 | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Saga DX 516 Vertical |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Saga DX Special JAMMA |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box DX (v1, 32 GB), также называется DX 1.1 | K6216, апрель 2020 | **Должна работать**, на настоящей приставке пока не проверена. Эмулятор C64: нужна его версия от 30.12.2026 или новее, она есть в Store |
-| Pandora Box DX 1.1 JAMMA |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box DX 1.2 |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box DX 1.3 (32 GB) | K6389, январь 2021 | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box DX 1.3 / King of Air 2 (32 GB) | K6392, январь 2021 | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box DX 1.3 Console Edition ("mini", 32 GB) | апрель 2021 | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box DX 1.4 JAMMA (v1, 32 GB) | K6392, июль 2021 | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box DX 1.4 JAMMA (v2) |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box DX 1.4 JAMMA (v3) |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box DX 1.4 (v1) |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box DX 1.4 (v2) |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box EX |  | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box CX 2800 | K6327, июль 2020 | **Должна работать**, на настоящей приставке пока не проверена |
-| Pandora Box CX 1.2 |  | **Должна работать**, на настоящей приставке пока не проверена |
+| Pandora Saga DX Plus (v1) |  | Должна работать |
+| Pandora Saga DX Plus (v2) |  | Должна работать |
+| Pandora Saga DX 2 Plus | RK3128 V1.1 | Должна работать |
+| Pandora Saga DX 516 Vertical |  | Должна работать |
+| Pandora Saga DX Special JAMMA |  | Должна работать |
+| Pandora Box DX (v1, 32 GB), также называется DX 1.1 | K6216, апрель 2020 | Должна работать. Эмулятор C64: нужна его версия от 30.12.2026 или новее, она есть в Store |
+| Pandora Box DX 1.1 JAMMA |  | Должна работать |
+| Pandora Box DX 1.2 |  | Должна работать |
+| Pandora Box DX 1.3 (32 GB) | K6389, январь 2021 | Должна работать |
+| Pandora Box DX 1.3 / King of Air 2 (32 GB) | K6392, январь 2021 | Должна работать |
+| Pandora Box DX 1.3 Console Edition ("mini", 32 GB) | апрель 2021 | Должна работать |
+| Pandora Box DX 1.4 JAMMA (v1, 32 GB) | K6392, июль 2021 | Должна работать |
+| Pandora Box DX 1.4 JAMMA (v2) |  | Должна работать |
+| Pandora Box DX 1.4 JAMMA (v3) |  | Должна работать |
+| Pandora Box DX 1.4 (v1) |  | Должна работать |
+| Pandora Box DX 1.4 (v2) |  | Должна работать |
+| Pandora Box EX |  | Должна работать |
+| Pandora Box CX 2800 | K6327, июль 2020 | Должна работать |
+| Pandora Box CX 1.2 |  | Должна работать |
 
-«Должна работать» означает: установщик узнаёт файлы на карте этой приставки и может создать из них карту kiwilaser. Это проверено только на компьютере. Ваша исходная карта не изменяется, поэтому вы всегда можете вернуться назад.
+«Должна работать» означает: установщик узнаёт файлы на карте этой приставки и может создать из них карту kiwilaser. Это проверено только на компьютере; на настоящей приставке этого ещё никто не пробовал. Ваша исходная карта не изменяется, поэтому вы всегда можете вернуться назад.
 Если у вас есть одна из этих приставок, [расскажите нам](https://github.com/Kiwi-Laser/installer/issues), как всё прошло.
 
 Одну и ту же приставку могут продавать с другой прошивкой. Установщик сначала проверяет вашу карту: если он не знает файлы, он ничего не записывает и показывает несколько
@@ -235,7 +235,7 @@ Kiwilaser в стадии **alpha**. Пока подтверждена одна 
 
 ### Могут ли RetroArch и EmulationStation работать на Pandora Box DX?
 
-Да, если ваша приставка входит в [список поддерживаемых моделей](#supported-pandoras-box-models). На карте kiwilaser есть оба: EmulationStation – стартовое меню, а RetroArch идёт с 128 эмуляторами.
+Да, если ваша приставка входит в [список поддерживаемых моделей](#supported-pandoras-box-models). На карте kiwilaser есть оба: EmulationStation – стартовое меню, а в RetroArch до 128 эмуляторов.
 
 ### Не изменит ли это мою Pandora's Box и не превратит ли в «кирпич»?
 
@@ -279,7 +279,7 @@ Kiwilaser в стадии **alpha**. Пока подтверждена одна 
 
 ### Есть ли RetroAchievements?
 
-Они встроены в RetroArch и выключены. Включаются в RetroArch: Settings > Achievements. Для них приставке нужно сетевое подключение.
+Да, для игр, которые работают в RetroArch. В стартовом меню выберите **Start > RETROACHIEVEMENTS** и войдите с бесплатной учётной записью [retroachievements.org](https://retroachievements.org). Нужны EmulationStation v82 или новее (есть в Store) и сетевое подключение. Вход на настоящей приставке ещё не проверен.
 
 ### Входят ли в комплект игры или ROM?
 
@@ -291,7 +291,7 @@ Kiwilaser в стадии **alpha**. Пока подтверждена одна 
 
 ## Благодарности
 
-Загрузочный хук в файлах прошивки приставки основан на `dxrepack` от Team Pandory, с нашими собственными изменениями. На картах, сделанных до 2027 года, есть ещё лаунчер на основе их `dxnative`. Спасибо!
+Механизм запуска в файлах прошивки приставки основан на `dxrepack` от Team Pandory, с нашими собственными изменениями. На картах, сделанных до 2027 года, есть ещё лаунчер на основе их `dxnative`. Спасибо!
 
 ## Лицензия
 
